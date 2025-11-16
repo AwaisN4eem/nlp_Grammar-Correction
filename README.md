@@ -79,7 +79,5 @@ Based on recent run:
 
 **No embeddings generated**: Check that `ocr_output/combined_dataset.json` has `ocr_text` field
 
-**Unicode errors**: Already fixed - no emojis in logs
-
 **LanguageTool warning**: Optional - install Java or works with rules only
 
