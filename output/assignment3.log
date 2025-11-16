@@ -1,0 +1,534 @@
+2025-11-08 22:25:25,936 - __main__ - INFO - ================================================================================
+2025-11-08 22:25:25,937 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-08 22:25:25,938 - __main__ - INFO - ================================================================================
+2025-11-08 22:25:25,938 - __main__ - INFO - 
+2025-11-08 22:25:26,022 - __main__ - INFO - PART 1: GRAMMAR CORRECTION & SUMMARY REFINEMENT
+2025-11-08 22:25:27,401 - __main__ - INFO - GENERATING DOCUMENT EMBEDDINGS
+2025-11-08 22:30:11,828 - __main__ - INFO - ================================================================================
+2025-11-08 22:30:11,828 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-08 22:30:11,831 - __main__ - INFO - ================================================================================
+2025-11-08 22:30:11,831 - __main__ - INFO - 
+2025-11-08 22:30:11,832 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:30:11,833 - __main__ - INFO - PART 1: GRAMMAR CORRECTION & SUMMARY REFINEMENT
+2025-11-08 22:30:11,834 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:30:12,779 - __main__ - INFO - 
+Part 1 complete! Processed 165 summaries
+
+2025-11-08 22:30:12,790 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:30:12,791 - __main__ - INFO - GENERATING DOCUMENT EMBEDDINGS
+2025-11-08 22:30:12,792 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:30:23,628 - __main__ - INFO - 
+Embeddings generated! Shape: (165, 50)
+
+2025-11-08 22:30:23,632 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:30:23,633 - __main__ - INFO - PART 2: LEGAL CASE SIMILARITY RETRIEVAL
+2025-11-08 22:30:23,634 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:30:23,840 - __main__ - ERROR - ERROR during execution: name 'results_dicts' is not defined
+Traceback (most recent call last):
+  File "G:\nlpassign2\assignment3\run_assignment3.py", line 102, in run_all
+    self.run_similarity_retrieval()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "G:\nlpassign2\assignment3\run_assignment3.py", line 181, in run_similarity_retrieval
+    results = retrieval.run_retrieval_analysis(
+        top_k=self.config.TOP_K_SIMILAR,
+        num_sample_queries=self.config.NUM_SAMPLE_QUERIES
+    )
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 427, in run_retrieval_analysis
+    self._save_results(results, top_k)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 488, in _save_results
+    self._save_analysis(results)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 531, in _save_analysis
+    'sample_queries': results_dicts[:5] if len(results) >= 5 else results_dicts
+                      ^^^^^^^^^^^^^
+NameError: name 'results_dicts' is not defined
+2025-11-08 22:32:07,626 - __main__ - INFO - ================================================================================
+2025-11-08 22:32:07,627 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-08 22:32:07,627 - __main__ - INFO - ================================================================================
+2025-11-08 22:32:07,628 - __main__ - INFO - 
+2025-11-08 22:32:07,628 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:32:07,629 - __main__ - INFO - PART 1: GRAMMAR CORRECTION & SUMMARY REFINEMENT
+2025-11-08 22:32:07,630 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:32:10,190 - __main__ - INFO - 
+Part 1 complete! Processed 165 summaries
+
+2025-11-08 22:32:10,200 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:32:10,203 - __main__ - INFO - GENERATING DOCUMENT EMBEDDINGS
+2025-11-08 22:32:10,203 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:51:51,072 - __main__ - INFO - ================================================================================
+2025-11-08 22:51:51,073 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-08 22:51:51,074 - __main__ - INFO - ================================================================================
+2025-11-08 22:51:51,075 - __main__ - INFO - 
+2025-11-08 22:51:51,075 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:51:51,075 - __main__ - INFO - PART 1: GRAMMAR CORRECTION & SUMMARY REFINEMENT
+2025-11-08 22:51:51,076 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:51:52,090 - __main__ - INFO - 
+Part 1 complete! Processed 165 summaries
+
+2025-11-08 22:51:52,100 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:51:52,101 - __main__ - INFO - GENERATING DOCUMENT EMBEDDINGS
+2025-11-08 22:51:52,104 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:51:52,107 - __main__ - INFO - INFO: Embeddings already exist at G:\nlpassign2\assignment3\embeddings\document_embeddings.npy
+2025-11-08 22:52:03,914 - __main__ - INFO - 
+Embeddings generated! Shape: (165, 50)
+
+2025-11-08 22:52:03,917 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:52:03,918 - __main__ - INFO - PART 2: LEGAL CASE SIMILARITY RETRIEVAL
+2025-11-08 22:52:03,921 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:52:04,217 - __main__ - ERROR - ERROR during execution: name 'results_dicts' is not defined
+Traceback (most recent call last):
+  File "G:\nlpassign2\assignment3\run_assignment3.py", line 102, in run_all
+    self.run_similarity_retrieval()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "G:\nlpassign2\assignment3\run_assignment3.py", line 181, in run_similarity_retrieval
+    results = retrieval.run_retrieval_analysis(
+        top_k=self.config.TOP_K_SIMILAR,
+        num_sample_queries=self.config.NUM_SAMPLE_QUERIES
+    )
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 427, in run_retrieval_analysis
+    self._save_results(results, top_k)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 488, in _save_results
+    self._save_analysis(results)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 531, in _save_analysis
+    'sample_queries': results_dicts[:5] if len(results) >= 5 else results_dicts
+                      ^^^^^^^^^^^^^
+NameError: name 'results_dicts' is not defined
+2025-11-08 22:53:15,820 - __main__ - INFO - ================================================================================
+2025-11-08 22:53:15,822 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-08 22:53:15,823 - __main__ - INFO - ================================================================================
+2025-11-08 22:53:15,825 - __main__ - INFO - 
+2025-11-08 22:53:15,825 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:53:15,826 - __main__ - INFO - PART 1: GRAMMAR CORRECTION & SUMMARY REFINEMENT
+2025-11-08 22:53:15,827 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:53:17,323 - __main__ - INFO - 
+Part 1 complete! Processed 165 summaries
+
+2025-11-08 22:53:17,409 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:53:17,420 - __main__ - INFO - ASSIGNMENT 3 COMPLETE!
+2025-11-08 22:53:17,425 - __main__ - INFO - ================================================================================
+2025-11-08 22:53:17,428 - __main__ - INFO - 
+Output Files:
+2025-11-08 22:53:17,431 - __main__ - INFO -    Output directory: G:\nlpassign2\assignment3\output
+2025-11-08 22:53:17,437 - __main__ - INFO -    Embeddings directory: G:\nlpassign2\assignment3\embeddings
+2025-11-08 22:53:17,442 - __main__ - INFO - 
+Key Results:
+2025-11-08 22:53:17,445 - __main__ - INFO -    Part 1 - Grammar Correction:
+2025-11-08 22:53:17,448 - __main__ - INFO -       • grammar_corrections_comparison.csv
+2025-11-08 22:53:17,449 - __main__ - INFO -       • grammar_corrections_full.json
+2025-11-08 22:53:17,451 - __main__ - INFO -       • grammar_analysis.json
+2025-11-08 22:53:17,453 - __main__ - INFO - 
+   Part 2 - Similarity Retrieval:
+2025-11-08 22:53:17,454 - __main__ - INFO -       • similarity_retrieval_results.csv
+2025-11-08 22:53:17,454 - __main__ - INFO -       • similarity_retrieval_full.json
+2025-11-08 22:53:17,455 - __main__ - INFO -       • similarity_analysis.json
+2025-11-08 22:53:17,456 - __main__ - INFO - 
+================================================================================
+
+2025-11-08 22:53:40,542 - __main__ - INFO - ================================================================================
+2025-11-08 22:53:40,545 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-08 22:53:40,546 - __main__ - INFO - ================================================================================
+2025-11-08 22:53:40,547 - __main__ - INFO - 
+2025-11-08 22:53:40,618 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:53:40,620 - __main__ - INFO - PART 2: LEGAL CASE SIMILARITY RETRIEVAL
+2025-11-08 22:53:40,621 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:53:40,858 - __main__ - ERROR - ERROR during execution: name 'results_dicts' is not defined
+Traceback (most recent call last):
+  File "G:\nlpassign2\assignment3\run_assignment3.py", line 102, in run_all
+    self.run_similarity_retrieval()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "G:\nlpassign2\assignment3\run_assignment3.py", line 181, in run_similarity_retrieval
+    results = retrieval.run_retrieval_analysis(
+        top_k=self.config.TOP_K_SIMILAR,
+        num_sample_queries=self.config.NUM_SAMPLE_QUERIES
+    )
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 427, in run_retrieval_analysis
+    self._save_results(results, top_k)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 488, in _save_results
+    self._save_analysis(results)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 531, in _save_analysis
+    'sample_queries': results_dicts[:5] if len(results) >= 5 else results_dicts
+                      ^^^^^^^^^^^^^
+NameError: name 'results_dicts' is not defined
+2025-11-08 22:55:15,422 - __main__ - INFO - ================================================================================
+2025-11-08 22:55:15,423 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-08 22:55:15,423 - __main__ - INFO - ================================================================================
+2025-11-08 22:55:15,424 - __main__ - INFO - 
+2025-11-08 22:55:15,424 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:55:15,425 - __main__ - INFO - PART 1: GRAMMAR CORRECTION & SUMMARY REFINEMENT
+2025-11-08 22:55:15,425 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:55:16,450 - __main__ - INFO - 
+Part 1 complete! Processed 165 summaries
+
+2025-11-08 22:55:16,460 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:55:16,462 - __main__ - INFO - GENERATING DOCUMENT EMBEDDINGS
+2025-11-08 22:55:16,462 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:55:16,463 - __main__ - INFO - INFO: Embeddings already exist at G:\nlpassign2\assignment3\embeddings\document_embeddings.npy
+2025-11-08 22:55:27,813 - __main__ - INFO - 
+Embeddings generated! Shape: (165, 50)
+
+2025-11-08 22:55:27,816 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:55:27,816 - __main__ - INFO - PART 2: LEGAL CASE SIMILARITY RETRIEVAL
+2025-11-08 22:55:27,817 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:55:28,087 - __main__ - ERROR - ERROR during execution: name 'results_dicts' is not defined
+Traceback (most recent call last):
+  File "G:\nlpassign2\assignment3\run_assignment3.py", line 102, in run_all
+    self.run_similarity_retrieval()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "G:\nlpassign2\assignment3\run_assignment3.py", line 181, in run_similarity_retrieval
+    results = retrieval.run_retrieval_analysis(
+        top_k=self.config.TOP_K_SIMILAR,
+        num_sample_queries=self.config.NUM_SAMPLE_QUERIES
+    )
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 427, in run_retrieval_analysis
+    self._save_results(results, top_k)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 488, in _save_results
+    self._save_analysis(results)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 531, in _save_analysis
+    'sample_queries': results_dicts[:5] if len(results) >= 5 else results_dicts
+                      ^^^^^^^^^^^^^
+NameError: name 'results_dicts' is not defined
+2025-11-08 22:55:59,520 - __main__ - INFO - ================================================================================
+2025-11-08 22:55:59,521 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-08 22:55:59,521 - __main__ - INFO - ================================================================================
+2025-11-08 22:55:59,522 - __main__ - INFO - 
+2025-11-08 22:55:59,522 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:55:59,523 - __main__ - INFO - PART 1: GRAMMAR CORRECTION & SUMMARY REFINEMENT
+2025-11-08 22:55:59,523 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:56:00,574 - __main__ - INFO - 
+Part 1 complete! Processed 165 summaries
+
+2025-11-08 22:56:00,581 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:56:00,581 - __main__ - INFO - GENERATING DOCUMENT EMBEDDINGS
+2025-11-08 22:56:00,582 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:56:00,583 - __main__ - INFO - INFO: Embeddings already exist at G:\nlpassign2\assignment3\embeddings\document_embeddings.npy
+2025-11-08 22:56:10,355 - __main__ - INFO - 
+Embeddings generated! Shape: (165, 50)
+
+2025-11-08 22:56:10,363 - __main__ - INFO - 
+================================================================================
+2025-11-08 22:56:10,365 - __main__ - INFO - PART 2: LEGAL CASE SIMILARITY RETRIEVAL
+2025-11-08 22:56:10,366 - __main__ - INFO - ================================================================================
+
+2025-11-08 22:56:10,535 - __main__ - ERROR - ERROR during execution: name 'results_dicts' is not defined
+Traceback (most recent call last):
+  File "G:\nlpassign2\assignment3\run_assignment3.py", line 102, in run_all
+    self.run_similarity_retrieval()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "G:\nlpassign2\assignment3\run_assignment3.py", line 181, in run_similarity_retrieval
+    results = retrieval.run_retrieval_analysis(
+        top_k=self.config.TOP_K_SIMILAR,
+        num_sample_queries=self.config.NUM_SAMPLE_QUERIES
+    )
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 427, in run_retrieval_analysis
+    self._save_results(results, top_k)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 488, in _save_results
+    self._save_analysis(results)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "G:\nlpassign2\assignment3\similarity_retrieval.py", line 531, in _save_analysis
+    'sample_queries': results_dicts[:5] if len(results) >= 5 else results_dicts
+                      ^^^^^^^^^^^^^
+NameError: name 'results_dicts' is not defined
+2025-11-08 23:04:15,785 - __main__ - INFO - ================================================================================
+2025-11-08 23:04:15,788 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-08 23:04:15,789 - __main__ - INFO - ================================================================================
+2025-11-08 23:04:15,789 - __main__ - INFO - 
+2025-11-08 23:04:15,855 - __main__ - INFO - 
+================================================================================
+2025-11-08 23:04:15,857 - __main__ - INFO - GENERATING DOCUMENT EMBEDDINGS
+2025-11-08 23:04:15,858 - __main__ - INFO - ================================================================================
+
+2025-11-08 23:04:15,876 - __main__ - INFO - INFO: Embeddings already exist at G:\nlpassign2\assignment3\embeddings\document_embeddings.npy
+2025-11-08 23:06:43,789 - __main__ - INFO - 
+Embeddings generated! Shape: (165, 50)
+
+2025-11-08 23:06:43,797 - __main__ - INFO - 
+================================================================================
+2025-11-08 23:06:43,798 - __main__ - INFO - PART 2: LEGAL CASE SIMILARITY RETRIEVAL
+2025-11-08 23:06:43,799 - __main__ - INFO - ================================================================================
+
+2025-11-08 23:06:44,033 - __main__ - INFO - 
+Part 2 complete! Processed 10 queries
+
+2025-11-08 23:06:44,035 - __main__ - INFO - 
+================================================================================
+2025-11-08 23:06:44,035 - __main__ - INFO - ASSIGNMENT 3 COMPLETE!
+2025-11-08 23:06:44,036 - __main__ - INFO - ================================================================================
+2025-11-08 23:06:44,036 - __main__ - INFO - 
+Output Files:
+2025-11-08 23:06:44,036 - __main__ - INFO -    Output directory: G:\nlpassign2\assignment3\output
+2025-11-08 23:06:44,037 - __main__ - INFO -    Embeddings directory: G:\nlpassign2\assignment3\embeddings
+2025-11-08 23:06:44,037 - __main__ - INFO - 
+Key Results:
+2025-11-08 23:06:44,038 - __main__ - INFO -    Part 1 - Grammar Correction:
+2025-11-08 23:06:44,039 - __main__ - INFO -       • grammar_corrections_comparison.csv
+2025-11-08 23:06:44,041 - __main__ - INFO -       • grammar_corrections_full.json
+2025-11-08 23:06:44,043 - __main__ - INFO -       • grammar_analysis.json
+2025-11-08 23:06:44,045 - __main__ - INFO - 
+   Part 2 - Similarity Retrieval:
+2025-11-08 23:06:44,047 - __main__ - INFO -       • similarity_retrieval_results.csv
+2025-11-08 23:06:44,048 - __main__ - INFO -       • similarity_retrieval_full.json
+2025-11-08 23:06:44,049 - __main__ - INFO -       • similarity_analysis.json
+2025-11-08 23:06:44,050 - __main__ - INFO - 
+================================================================================
+
+2025-11-08 23:07:32,474 - __main__ - INFO - ================================================================================
+2025-11-08 23:07:32,475 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-08 23:07:32,475 - __main__ - INFO - ================================================================================
+2025-11-08 23:07:32,476 - __main__ - INFO - 
+2025-11-08 23:07:32,476 - __main__ - INFO - 
+================================================================================
+2025-11-08 23:07:32,477 - __main__ - INFO - PART 1: GRAMMAR CORRECTION & SUMMARY REFINEMENT
+2025-11-08 23:07:32,477 - __main__ - INFO - ================================================================================
+
+2025-11-08 23:07:33,720 - __main__ - INFO - 
+Part 1 complete! Processed 165 summaries
+
+2025-11-08 23:07:33,728 - __main__ - INFO - Skipping embedding generation
+
+2025-11-08 23:07:33,730 - __main__ - INFO - 
+================================================================================
+2025-11-08 23:07:33,731 - __main__ - INFO - PART 2: LEGAL CASE SIMILARITY RETRIEVAL
+2025-11-08 23:07:33,733 - __main__ - INFO - ================================================================================
+
+2025-11-08 23:07:33,912 - __main__ - INFO - 
+Part 2 complete! Processed 10 queries
+
+2025-11-08 23:07:33,915 - __main__ - INFO - 
+================================================================================
+2025-11-08 23:07:33,917 - __main__ - INFO - ASSIGNMENT 3 COMPLETE!
+2025-11-08 23:07:33,918 - __main__ - INFO - ================================================================================
+2025-11-08 23:07:33,919 - __main__ - INFO - 
+Output Files:
+2025-11-08 23:07:33,919 - __main__ - INFO -    Output directory: G:\nlpassign2\assignment3\output
+2025-11-08 23:07:33,920 - __main__ - INFO -    Embeddings directory: G:\nlpassign2\assignment3\embeddings
+2025-11-08 23:07:33,923 - __main__ - INFO - 
+Key Results:
+2025-11-08 23:07:33,924 - __main__ - INFO -    Part 1 - Grammar Correction:
+2025-11-08 23:07:33,925 - __main__ - INFO -       • grammar_corrections_comparison.csv
+2025-11-08 23:07:33,925 - __main__ - INFO -       • grammar_corrections_full.json
+2025-11-08 23:07:33,926 - __main__ - INFO -       • grammar_analysis.json
+2025-11-08 23:07:33,926 - __main__ - INFO - 
+   Part 2 - Similarity Retrieval:
+2025-11-08 23:07:33,930 - __main__ - INFO -       • similarity_retrieval_results.csv
+2025-11-08 23:07:33,932 - __main__ - INFO -       • similarity_retrieval_full.json
+2025-11-08 23:07:33,933 - __main__ - INFO -       • similarity_analysis.json
+2025-11-08 23:07:33,935 - __main__ - INFO - 
+================================================================================
+
+2025-11-08 23:13:21,183 - __main__ - INFO - ================================================================================
+2025-11-08 23:13:21,183 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-08 23:13:21,184 - __main__ - INFO - ================================================================================
+2025-11-08 23:13:21,184 - __main__ - INFO - 
+2025-11-08 23:13:21,185 - __main__ - INFO - 
+================================================================================
+2025-11-08 23:13:21,185 - __main__ - INFO - PART 1: GRAMMAR CORRECTION & SUMMARY REFINEMENT
+2025-11-08 23:13:21,186 - __main__ - INFO - ================================================================================
+
+2025-11-08 23:13:22,446 - __main__ - INFO - 
+Part 1 complete! Processed 165 summaries
+
+2025-11-08 23:13:22,455 - __main__ - INFO - 
+================================================================================
+2025-11-08 23:13:22,456 - __main__ - INFO - GENERATING DOCUMENT EMBEDDINGS
+2025-11-08 23:13:22,457 - __main__ - INFO - ================================================================================
+
+2025-11-08 23:13:22,458 - __main__ - INFO - INFO: Embeddings already exist at G:\nlpassign2\assignment3\embeddings\document_embeddings.npy
+2025-11-08 23:13:35,681 - __main__ - INFO - 
+Embeddings generated! Shape: (165, 50)
+
+2025-11-08 23:13:35,685 - __main__ - INFO - 
+================================================================================
+2025-11-08 23:13:35,686 - __main__ - INFO - PART 2: LEGAL CASE SIMILARITY RETRIEVAL
+2025-11-08 23:13:35,686 - __main__ - INFO - ================================================================================
+
+2025-11-08 23:13:35,954 - __main__ - INFO - 
+Part 2 complete! Processed 10 queries
+
+2025-11-08 23:13:35,959 - __main__ - INFO - 
+================================================================================
+2025-11-08 23:13:35,960 - __main__ - INFO - ASSIGNMENT 3 COMPLETE!
+2025-11-08 23:13:35,960 - __main__ - INFO - ================================================================================
+2025-11-08 23:13:35,961 - __main__ - INFO - 
+Output Files:
+2025-11-08 23:13:35,962 - __main__ - INFO -    Output directory: G:\nlpassign2\assignment3\output
+2025-11-08 23:13:35,963 - __main__ - INFO -    Embeddings directory: G:\nlpassign2\assignment3\embeddings
+2025-11-08 23:13:35,967 - __main__ - INFO - 
+Key Results:
+2025-11-08 23:13:35,971 - __main__ - INFO -    Part 1 - Grammar Correction:
+2025-11-08 23:13:35,974 - __main__ - INFO -       • grammar_corrections_comparison.csv
+2025-11-08 23:13:35,976 - __main__ - INFO -       • grammar_corrections_full.json
+2025-11-08 23:13:35,976 - __main__ - INFO -       • grammar_analysis.json
+2025-11-08 23:13:35,977 - __main__ - INFO - 
+   Part 2 - Similarity Retrieval:
+2025-11-08 23:13:35,978 - __main__ - INFO -       • similarity_retrieval_results.csv
+2025-11-08 23:13:35,978 - __main__ - INFO -       • similarity_retrieval_full.json
+2025-11-08 23:13:35,979 - __main__ - INFO -       • similarity_analysis.json
+2025-11-08 23:13:35,980 - __main__ - INFO - 
+================================================================================
+
+2025-11-09 00:52:27,412 - __main__ - INFO - ================================================================================
+2025-11-09 00:52:27,413 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-09 00:52:27,414 - __main__ - INFO - ================================================================================
+2025-11-09 00:52:27,414 - __main__ - INFO - 
+2025-11-09 00:52:27,415 - __main__ - INFO - 
+================================================================================
+2025-11-09 00:52:27,415 - __main__ - INFO - PART 1: GRAMMAR CORRECTION & SUMMARY REFINEMENT
+2025-11-09 00:52:27,416 - __main__ - INFO - ================================================================================
+
+2025-11-09 00:52:29,280 - __main__ - INFO - 
+Part 1 complete! Processed 165 summaries
+
+2025-11-09 00:52:29,289 - __main__ - INFO - 
+================================================================================
+2025-11-09 00:52:29,290 - __main__ - INFO - GENERATING DOCUMENT EMBEDDINGS
+2025-11-09 00:52:29,291 - __main__ - INFO - ================================================================================
+
+2025-11-09 00:52:29,292 - __main__ - INFO - INFO: Embeddings already exist at G:\nlpassign2\assignment3\embeddings\document_embeddings.npy
+2025-11-09 00:52:50,409 - __main__ - INFO - 
+Embeddings generated! Shape: (165, 50)
+
+2025-11-09 00:52:50,435 - __main__ - INFO - 
+================================================================================
+2025-11-09 00:52:50,439 - __main__ - INFO - PART 2: LEGAL CASE SIMILARITY RETRIEVAL
+2025-11-09 00:52:50,442 - __main__ - INFO - ================================================================================
+
+2025-11-09 00:52:51,109 - __main__ - INFO - 
+Part 2 complete! Processed 10 queries
+
+2025-11-09 00:52:51,120 - __main__ - INFO - 
+================================================================================
+2025-11-09 00:52:51,123 - __main__ - INFO - ASSIGNMENT 3 COMPLETE!
+2025-11-09 00:52:51,124 - __main__ - INFO - ================================================================================
+2025-11-09 00:52:51,125 - __main__ - INFO - 
+Output Files:
+2025-11-09 00:52:51,127 - __main__ - INFO -    Output directory: G:\nlpassign2\assignment3\output
+2025-11-09 00:52:51,142 - __main__ - INFO -    Embeddings directory: G:\nlpassign2\assignment3\embeddings
+2025-11-09 00:52:51,144 - __main__ - INFO - 
+Key Results:
+2025-11-09 00:52:51,155 - __main__ - INFO -    Part 1 - Grammar Correction:
+2025-11-09 00:52:51,157 - __main__ - INFO -       • grammar_corrections_comparison.csv
+2025-11-09 00:52:51,160 - __main__ - INFO -       • grammar_corrections_full.json
+2025-11-09 00:52:51,170 - __main__ - INFO -       • grammar_analysis.json
+2025-11-09 00:52:51,172 - __main__ - INFO - 
+   Part 2 - Similarity Retrieval:
+2025-11-09 00:52:51,173 - __main__ - INFO -       • similarity_retrieval_results.csv
+2025-11-09 00:52:51,174 - __main__ - INFO -       • similarity_retrieval_full.json
+2025-11-09 00:52:51,175 - __main__ - INFO -       • similarity_analysis.json
+2025-11-09 00:52:51,175 - __main__ - INFO - 
+================================================================================
+
+2025-11-09 01:05:47,964 - __main__ - INFO - ================================================================================
+2025-11-09 01:05:47,964 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-09 01:05:47,965 - __main__ - INFO - ================================================================================
+2025-11-09 01:05:47,966 - __main__ - INFO - 
+2025-11-09 01:05:47,966 - __main__ - INFO - 
+================================================================================
+2025-11-09 01:05:47,967 - __main__ - INFO - PART 1: GRAMMAR CORRECTION & SUMMARY REFINEMENT
+2025-11-09 01:05:47,968 - __main__ - INFO - ================================================================================
+
+2025-11-09 01:05:53,210 - __main__ - INFO - 
+Part 1 complete! Processed 165 summaries
+
+2025-11-09 01:05:53,217 - __main__ - INFO - Skipping embedding generation
+
+2025-11-09 01:05:53,218 - __main__ - INFO - Skipping similarity retrieval
+
+2025-11-09 01:05:53,220 - __main__ - INFO - 
+================================================================================
+2025-11-09 01:05:53,222 - __main__ - INFO - ASSIGNMENT 3 COMPLETE!
+2025-11-09 01:05:53,223 - __main__ - INFO - ================================================================================
+2025-11-09 01:05:53,224 - __main__ - INFO - 
+Output Files:
+2025-11-09 01:05:53,225 - __main__ - INFO -    Output directory: G:\nlpassign2\assignment3\output
+2025-11-09 01:05:53,225 - __main__ - INFO -    Embeddings directory: G:\nlpassign2\assignment3\embeddings
+2025-11-09 01:05:53,226 - __main__ - INFO - 
+Key Results:
+2025-11-09 01:05:53,226 - __main__ - INFO -    Part 1 - Grammar Correction:
+2025-11-09 01:05:53,227 - __main__ - INFO -       • grammar_corrections_comparison.csv
+2025-11-09 01:05:53,227 - __main__ - INFO -       • grammar_corrections_full.json
+2025-11-09 01:05:53,228 - __main__ - INFO -       • grammar_analysis.json
+2025-11-09 01:05:53,229 - __main__ - INFO - 
+   Part 2 - Similarity Retrieval:
+2025-11-09 01:05:53,229 - __main__ - INFO -       • similarity_retrieval_results.csv
+2025-11-09 01:05:53,230 - __main__ - INFO -       • similarity_retrieval_full.json
+2025-11-09 01:05:53,230 - __main__ - INFO -       • similarity_analysis.json
+2025-11-09 01:05:53,231 - __main__ - INFO - 
+================================================================================
+
+2025-11-09 01:06:21,719 - __main__ - INFO - ================================================================================
+2025-11-09 01:06:21,720 - __main__ - INFO - ASSIGNMENT 3: GRAMMAR CORRECTION & SIMILARITY RETRIEVAL
+2025-11-09 01:06:21,720 - __main__ - INFO - ================================================================================
+2025-11-09 01:06:21,724 - __main__ - INFO - 
+2025-11-09 01:06:21,724 - __main__ - INFO - Skipping grammar correction
+
+2025-11-09 01:06:21,727 - __main__ - INFO - Skipping embedding generation
+
+2025-11-09 01:06:21,727 - __main__ - INFO - 
+================================================================================
+2025-11-09 01:06:21,730 - __main__ - INFO - PART 2: LEGAL CASE SIMILARITY RETRIEVAL
+2025-11-09 01:06:21,731 - __main__ - INFO - ================================================================================
+
+2025-11-09 01:06:21,961 - __main__ - INFO - 
+Part 2 complete! Processed 10 queries
+
+2025-11-09 01:06:21,966 - __main__ - INFO - 
+================================================================================
+2025-11-09 01:06:21,966 - __main__ - INFO - ASSIGNMENT 3 COMPLETE!
+2025-11-09 01:06:21,967 - __main__ - INFO - ================================================================================
+2025-11-09 01:06:21,967 - __main__ - INFO - 
+Output Files:
+2025-11-09 01:06:21,968 - __main__ - INFO -    Output directory: G:\nlpassign2\assignment3\output
+2025-11-09 01:06:21,969 - __main__ - INFO -    Embeddings directory: G:\nlpassign2\assignment3\embeddings
+2025-11-09 01:06:21,969 - __main__ - INFO - 
+Key Results:
+2025-11-09 01:06:21,970 - __main__ - INFO -    Part 1 - Grammar Correction:
+2025-11-09 01:06:21,970 - __main__ - INFO -       • grammar_corrections_comparison.csv
+2025-11-09 01:06:21,973 - __main__ - INFO -       • grammar_corrections_full.json
+2025-11-09 01:06:21,976 - __main__ - INFO -       • grammar_analysis.json
+2025-11-09 01:06:21,978 - __main__ - INFO - 
+   Part 2 - Similarity Retrieval:
+2025-11-09 01:06:21,979 - __main__ - INFO -       • similarity_retrieval_results.csv
+2025-11-09 01:06:21,981 - __main__ - INFO -       • similarity_retrieval_full.json
+2025-11-09 01:06:21,982 - __main__ - INFO -       • similarity_analysis.json
+2025-11-09 01:06:21,983 - __main__ - INFO - 
+================================================================================
+

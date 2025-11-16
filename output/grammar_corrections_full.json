@@ -1,0 +1,4640 @@
+{
+  "metadata": {
+    "timestamp": "2025-11-09 01:05:53",
+    "num_summaries": 165,
+    "total_corrections": 178
+  },
+  "results": [
+    {
+      "case_id": "SCP_2025_002",
+      "original_summary": "Admission establishedded inherited women.",
+      "corrected_summary": "An admission established inherited women.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "establishedded",
+          "correction": "established",
+          "position": 10
+        },
+        {
+          "type": "article_insertion",
+          "original": "Admission",
+          "correction": "An admission",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "corrected_stats": {
+        "char_count": 41,
+        "word_count": 5,
+        "avg_word_length": 7.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_003",
+      "original_summary": "Offence remainedded real place.",
+      "corrected_summary": "An offence remained real place.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "remainedded",
+          "correction": "remained",
+          "position": 8
+        },
+        {
+          "type": "article_insertion",
+          "original": "Offence",
+          "correction": "An offence",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "corrected_stats": {
+        "char_count": 31,
+        "word_count": 5,
+        "avg_word_length": 5.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_004",
+      "original_summary": "State learnedded present case.",
+      "corrected_summary": "A state learned present case.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "learnedded",
+          "correction": "learned",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "State",
+          "correction": "A state",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "corrected_stats": {
+        "char_count": 29,
+        "word_count": 5,
+        "avg_word_length": 5.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_005",
+      "original_summary": "Supervising fabricated aerial Reader.",
+      "corrected_summary": "Supervising fabricated aerial Reader.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_006",
+      "original_summary": "Nazia committedded learned pertaining.",
+      "corrected_summary": "Nazia committed learned pertaining.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 6
+        }
+      ],
+      "original_stats": {
+        "char_count": 38,
+        "word_count": 4,
+        "avg_word_length": 8.75
+      },
+      "corrected_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_007",
+      "original_summary": "Statements submittedded encounter life.",
+      "corrected_summary": "Statements submitted encounter life.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "submittedded",
+          "correction": "submitted",
+          "position": 11
+        }
+      ],
+      "original_stats": {
+        "char_count": 39,
+        "word_count": 4,
+        "avg_word_length": 9.0
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_008",
+      "original_summary": "Money basedded confessional prayer.",
+      "corrected_summary": "A money based confessional prayer.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "basedded",
+          "correction": "based",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "Money",
+          "correction": "A money",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 34,
+        "word_count": 5,
+        "avg_word_length": 6.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_009",
+      "original_summary": "Orders grantedded impugned jurisdiction.",
+      "corrected_summary": "Orders granted impugned jurisdiction.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "grantedded",
+          "correction": "granted",
+          "position": 7
+        }
+      ],
+      "original_stats": {
+        "char_count": 40,
+        "word_count": 4,
+        "avg_word_length": 9.25
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_010",
+      "original_summary": "Counsel committedded instant involvement.",
+      "corrected_summary": "Counsel committed instant involvement.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 8
+        }
+      ],
+      "original_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "corrected_stats": {
+        "char_count": 38,
+        "word_count": 4,
+        "avg_word_length": 8.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_011",
+      "original_summary": "Provinces interred justified terrorism.",
+      "corrected_summary": "Provinces interred justified terrorism.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 39,
+        "word_count": 4,
+        "avg_word_length": 9.0
+      },
+      "corrected_stats": {
+        "char_count": 39,
+        "word_count": 4,
+        "avg_word_length": 9.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_012",
+      "original_summary": "Petition receivedded sant ES.",
+      "corrected_summary": "A petition received sant ES.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "receivedded",
+          "correction": "received",
+          "position": 9
+        },
+        {
+          "type": "article_insertion",
+          "original": "Petition",
+          "correction": "A petition",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "corrected_stats": {
+        "char_count": 28,
+        "word_count": 5,
+        "avg_word_length": 4.8
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_013",
+      "original_summary": "Federation examinedded personal inter.",
+      "corrected_summary": "Federation examined personal inter.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "examinedded",
+          "correction": "examined",
+          "position": 11
+        }
+      ],
+      "original_stats": {
+        "char_count": 38,
+        "word_count": 4,
+        "avg_word_length": 8.75
+      },
+      "corrected_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_014",
+      "original_summary": "ASI established right time.",
+      "corrected_summary": "ASI established right time.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 27,
+        "word_count": 4,
+        "avg_word_length": 6.0
+      },
+      "corrected_stats": {
+        "char_count": 27,
+        "word_count": 4,
+        "avg_word_length": 6.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_015",
+      "original_summary": "Appeal returnedded live Appeal.",
+      "corrected_summary": "An appeal returned live Appeal.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "returnedded",
+          "correction": "returned",
+          "position": 7
+        },
+        {
+          "type": "article_insertion",
+          "original": "Appeal",
+          "correction": "An appeal",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "corrected_stats": {
+        "char_count": 31,
+        "word_count": 5,
+        "avg_word_length": 5.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_016",
+      "original_summary": "Contention committedded fatal gazf.",
+      "corrected_summary": "A contention committed fatal gazf.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 11
+        },
+        {
+          "type": "article_insertion",
+          "original": "Contention",
+          "correction": "A contention",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 34,
+        "word_count": 5,
+        "avg_word_length": 6.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_017",
+      "original_summary": "Investigation contendedded real time.",
+      "corrected_summary": "An investigation contended real time.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "contendedded",
+          "correction": "contended",
+          "position": 14
+        },
+        {
+          "type": "article_insertion",
+          "original": "Investigation",
+          "correction": "An investigation",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 5,
+        "avg_word_length": 6.6
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_018",
+      "original_summary": "Suit observedded instant Family.",
+      "corrected_summary": "A suit observed instant Family.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "observedded",
+          "correction": "observed",
+          "position": 5
+        },
+        {
+          "type": "article_insertion",
+          "original": "Suit",
+          "correction": "A suit",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 31,
+        "word_count": 5,
+        "avg_word_length": 5.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_019",
+      "original_summary": "Speeches hearinged social audience.",
+      "corrected_summary": "Speeches hearinged social audience.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_020",
+      "original_summary": "PW-1 damagedded independent time.",
+      "corrected_summary": "PW-1 damaged independent time.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "damagedded",
+          "correction": "damaged",
+          "position": 5
+        }
+      ],
+      "original_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "corrected_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_021",
+      "original_summary": "Haji reiteratedded first Deputy.",
+      "corrected_summary": "Haji reiterated first Deputy.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "reiteratedded",
+          "correction": "reiterated",
+          "position": 5
+        }
+      ],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_022",
+      "original_summary": "Outset laidded 496-B conformity.",
+      "corrected_summary": "An outset laidded 496-B conformity.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Outset",
+          "correction": "An outset",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 35,
+        "word_count": 5,
+        "avg_word_length": 6.2
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_023",
+      "original_summary": "Time associatedded impugned time.",
+      "corrected_summary": "A time associated impugned time.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "associatedded",
+          "correction": "associated",
+          "position": 5
+        },
+        {
+          "type": "article_insertion",
+          "original": "Time",
+          "correction": "A time",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 5,
+        "avg_word_length": 5.6
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_024",
+      "original_summary": "Judgment hearinged Honourable CriminalAppealNo.",
+      "corrected_summary": "Judgment hearinged Honourable CriminalAppealNo.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 47,
+        "word_count": 4,
+        "avg_word_length": 11.0
+      },
+      "corrected_stats": {
+        "char_count": 47,
+        "word_count": 4,
+        "avg_word_length": 11.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_025",
+      "original_summary": "ASI witnessessed sic place.",
+      "corrected_summary": "ASI witnessessed sic place.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 27,
+        "word_count": 4,
+        "avg_word_length": 6.0
+      },
+      "corrected_stats": {
+        "char_count": 27,
+        "word_count": 4,
+        "avg_word_length": 6.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_026",
+      "original_summary": "Appellant basedded impugned State.",
+      "corrected_summary": "Appellant based impugned State.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "basedded",
+          "correction": "based",
+          "position": 10
+        }
+      ],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_027",
+      "original_summary": "Societal transgenderred whereas children.",
+      "corrected_summary": "Societal transgenderred whereas children.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "corrected_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_028",
+      "original_summary": "DR. reiteratedded “ Nigar.",
+      "corrected_summary": "DR. reiterated “ Nigar.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "reiteratedded",
+          "correction": "reiterated",
+          "position": 4
+        }
+      ],
+      "original_stats": {
+        "char_count": 26,
+        "word_count": 4,
+        "avg_word_length": 5.75
+      },
+      "corrected_stats": {
+        "char_count": 23,
+        "word_count": 4,
+        "avg_word_length": 5.0
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_029",
+      "original_summary": "Application filedded dismissed. Family.",
+      "corrected_summary": "An application filed dismissed. Family.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "filedded",
+          "correction": "filed",
+          "position": 12
+        },
+        {
+          "type": "article_insertion",
+          "original": "Application",
+          "correction": "An application",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 39,
+        "word_count": 4,
+        "avg_word_length": 9.0
+      },
+      "corrected_stats": {
+        "char_count": 39,
+        "word_count": 5,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_030",
+      "original_summary": "Umer wyed > women.",
+      "corrected_summary": "Umer wyed > women.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 18,
+        "word_count": 4,
+        "avg_word_length": 3.75
+      },
+      "corrected_stats": {
+        "char_count": 18,
+        "word_count": 4,
+        "avg_word_length": 3.75
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_031",
+      "original_summary": "Number followsed fundamental dissolution.",
+      "corrected_summary": "A number followsed fundamental dissolution.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Number",
+          "correction": "A number",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "corrected_stats": {
+        "char_count": 43,
+        "word_count": 5,
+        "avg_word_length": 7.8
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_032",
+      "original_summary": "DR. adopted right view.",
+      "corrected_summary": "DR. adopted right view.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 23,
+        "word_count": 4,
+        "avg_word_length": 5.0
+      },
+      "corrected_stats": {
+        "char_count": 23,
+        "word_count": 4,
+        "avg_word_length": 5.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_033",
+      "original_summary": "Command [ed ode women.",
+      "corrected_summary": "Command [ed ode women.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 22,
+        "word_count": 4,
+        "avg_word_length": 4.75
+      },
+      "corrected_stats": {
+        "char_count": 22,
+        "word_count": 4,
+        "avg_word_length": 4.75
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_034",
+      "original_summary": "Surah reproducedded 01-1 male.",
+      "corrected_summary": "Surah reproduced 01-1 male.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "reproducedded",
+          "correction": "reproduced",
+          "position": 6
+        }
+      ],
+      "original_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "corrected_stats": {
+        "char_count": 27,
+        "word_count": 4,
+        "avg_word_length": 6.0
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_035",
+      "original_summary": "Interest wantsed prevalent ERRA.",
+      "corrected_summary": "An interest wantsed prevalent ERRA.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Interest",
+          "correction": "An interest",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 35,
+        "word_count": 5,
+        "avg_word_length": 6.2
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_036",
+      "original_summary": "Filing materialized relevant prayer.",
+      "corrected_summary": "A filing materialized relevant prayer.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Filing",
+          "correction": "A filing",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "corrected_stats": {
+        "char_count": 38,
+        "word_count": 5,
+        "avg_word_length": 6.8
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_037",
+      "original_summary": "Riba/Interest wantsed prevalent ERRA.",
+      "corrected_summary": "Riba/Interest wantsed prevalent ERRA.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_038",
+      "original_summary": "Le oded ley Ge.",
+      "corrected_summary": "Le oded ley Ge.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 15,
+        "word_count": 4,
+        "avg_word_length": 3.0
+      },
+      "corrected_stats": {
+        "char_count": 15,
+        "word_count": 4,
+        "avg_word_length": 3.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_039",
+      "original_summary": "Favor committedded left place.",
+      "corrected_summary": "A favor committed left place.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "Favor",
+          "correction": "A favor",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "corrected_stats": {
+        "char_count": 29,
+        "word_count": 5,
+        "avg_word_length": 5.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_040",
+      "original_summary": "Advocate committedded false council.",
+      "corrected_summary": "An advocate committed false council.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 9
+        },
+        {
+          "type": "article_insertion",
+          "original": "Advocate",
+          "correction": "An advocate",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 5,
+        "avg_word_length": 6.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_041",
+      "original_summary": "Shahani drivinged front State.",
+      "corrected_summary": "Shahani drivinged front State.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "corrected_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_042",
+      "original_summary": "Appellant learnedded fatal place.",
+      "corrected_summary": "Appellant learned fatal place.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "learnedded",
+          "correction": "learned",
+          "position": 10
+        }
+      ],
+      "original_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "corrected_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_043",
+      "original_summary": "Appellants answeredded affirmative enhancement.",
+      "corrected_summary": "Appellants answered affirmative enhancement.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "answeredded",
+          "correction": "answered",
+          "position": 11
+        }
+      ],
+      "original_stats": {
+        "char_count": 47,
+        "word_count": 4,
+        "avg_word_length": 11.0
+      },
+      "corrected_stats": {
+        "char_count": 44,
+        "word_count": 4,
+        "avg_word_length": 10.25
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_044",
+      "original_summary": "Muhammad acted 13-1630 Pyar.",
+      "corrected_summary": "Muhammad acted 13-1630 Pyar.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 28,
+        "word_count": 4,
+        "avg_word_length": 6.25
+      },
+      "corrected_stats": {
+        "char_count": 28,
+        "word_count": 4,
+        "avg_word_length": 6.25
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_045",
+      "original_summary": "Appellant answeredded careful importance.",
+      "corrected_summary": "Appellant answered careful importance.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "answeredded",
+          "correction": "answered",
+          "position": 10
+        }
+      ],
+      "original_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "corrected_stats": {
+        "char_count": 38,
+        "word_count": 4,
+        "avg_word_length": 8.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_046",
+      "original_summary": "Asad regardinged injured spaces.",
+      "corrected_summary": "Asad regardinged injured spaces.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_047",
+      "original_summary": "Gs nadied ¢ tlinall.",
+      "corrected_summary": "Gs nadied ¢ tlinall.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 20,
+        "word_count": 4,
+        "avg_word_length": 4.25
+      },
+      "corrected_stats": {
+        "char_count": 20,
+        "word_count": 4,
+        "avg_word_length": 4.25
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_048",
+      "original_summary": "Appellant learnedded alive non-availability.",
+      "corrected_summary": "Appellant learned alive non-availability.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "learnedded",
+          "correction": "learned",
+          "position": 10
+        }
+      ],
+      "original_stats": {
+        "char_count": 44,
+        "word_count": 4,
+        "avg_word_length": 10.25
+      },
+      "corrected_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_049",
+      "original_summary": "Accordance observedded corresponding Shariat.",
+      "corrected_summary": "An accordance observed corresponding Shariat.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "observedded",
+          "correction": "observed",
+          "position": 11
+        },
+        {
+          "type": "article_insertion",
+          "original": "Accordance",
+          "correction": "An accordance",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 45,
+        "word_count": 4,
+        "avg_word_length": 10.5
+      },
+      "corrected_stats": {
+        "char_count": 45,
+        "word_count": 5,
+        "avg_word_length": 8.2
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_050",
+      "original_summary": "Time admittedded major rules.",
+      "corrected_summary": "A time admitted major rules.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "admittedded",
+          "correction": "admitted",
+          "position": 5
+        },
+        {
+          "type": "article_insertion",
+          "original": "Time",
+          "correction": "A time",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "corrected_stats": {
+        "char_count": 28,
+        "word_count": 5,
+        "avg_word_length": 4.8
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_051",
+      "original_summary": "“ claimedded present recoveries.",
+      "corrected_summary": "“ claimed present recoveries.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "claimedded",
+          "correction": "claimed",
+          "position": 2
+        }
+      ],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "improvement_score": 0.1
+    },
+    {
+      "case_id": "SCP_2025_052",
+      "original_summary": "DR. submittedded instant May.",
+      "corrected_summary": "DR. submitted instant May.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "submittedded",
+          "correction": "submitted",
+          "position": 4
+        }
+      ],
+      "original_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "corrected_stats": {
+        "char_count": 26,
+        "word_count": 4,
+        "avg_word_length": 5.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_053",
+      "original_summary": "Day claimedded learned state.",
+      "corrected_summary": "A day claimed learned state.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "claimedded",
+          "correction": "claimed",
+          "position": 4
+        },
+        {
+          "type": "article_insertion",
+          "original": "Day",
+          "correction": "A day",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "corrected_stats": {
+        "char_count": 28,
+        "word_count": 5,
+        "avg_word_length": 4.8
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_054",
+      "original_summary": "Trial registeredded additional reference.",
+      "corrected_summary": "A trial registered additional reference.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "registeredded",
+          "correction": "registered",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "Trial",
+          "correction": "A trial",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "corrected_stats": {
+        "char_count": 40,
+        "word_count": 5,
+        "avg_word_length": 7.2
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_055",
+      "original_summary": "Litigation arguedded personal orders.",
+      "corrected_summary": "A litigation argued personal orders.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "arguedded",
+          "correction": "argued",
+          "position": 11
+        },
+        {
+          "type": "article_insertion",
+          "original": "Litigation",
+          "correction": "A litigation",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 5,
+        "avg_word_length": 6.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_056",
+      "original_summary": "Petition followinged ddl petitioners.",
+      "corrected_summary": "A petition followinged ddl petitioners.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Petition",
+          "correction": "A petition",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 39,
+        "word_count": 5,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_057",
+      "original_summary": "Shah playinged old parade.",
+      "corrected_summary": "Shah playinged old parade.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 26,
+        "word_count": 4,
+        "avg_word_length": 5.75
+      },
+      "corrected_stats": {
+        "char_count": 26,
+        "word_count": 4,
+        "avg_word_length": 5.75
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_058",
+      "original_summary": "Charge hearinged accused Court-I/.",
+      "corrected_summary": "A charge hearinged accused Court-I/.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Charge",
+          "correction": "A charge",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 5,
+        "avg_word_length": 6.4
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_059",
+      "original_summary": "Appeal offeredded instant time.",
+      "corrected_summary": "An appeal offered instant time.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "offeredded",
+          "correction": "offered",
+          "position": 7
+        },
+        {
+          "type": "article_insertion",
+          "original": "Appeal",
+          "correction": "An appeal",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "corrected_stats": {
+        "char_count": 31,
+        "word_count": 5,
+        "avg_word_length": 5.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_060",
+      "original_summary": "Trial filinged fatal Punishment.",
+      "corrected_summary": "A trial filinged fatal Punishment.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Trial",
+          "correction": "A trial",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 34,
+        "word_count": 5,
+        "avg_word_length": 6.0
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_061",
+      "original_summary": "Hand explainedded false parade.",
+      "corrected_summary": "Hand explained false parade.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "explainedded",
+          "correction": "explained",
+          "position": 5
+        }
+      ],
+      "original_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "corrected_stats": {
+        "char_count": 28,
+        "word_count": 4,
+        "avg_word_length": 6.25
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_062",
+      "original_summary": "Prosecution muffledded untrue place.",
+      "corrected_summary": "A prosecution muffled untrue place.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "muffledded",
+          "correction": "muffled",
+          "position": 12
+        },
+        {
+          "type": "article_insertion",
+          "original": "Prosecution",
+          "correction": "A prosecution",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "corrected_stats": {
+        "char_count": 35,
+        "word_count": 5,
+        "avg_word_length": 6.2
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_063",
+      "original_summary": "Members mergedded legal Tribunal.",
+      "corrected_summary": "Members merged legal Tribunal.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "mergedded",
+          "correction": "merged",
+          "position": 8
+        }
+      ],
+      "original_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "corrected_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_064",
+      "original_summary": "Book presentedded Indian conscience.",
+      "corrected_summary": "Book presented Indian conscience.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "presentedded",
+          "correction": "presented",
+          "position": 5
+        }
+      ],
+      "original_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "corrected_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_065",
+      "original_summary": "Shah playinged old parade.",
+      "corrected_summary": "Shah playinged old parade.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 26,
+        "word_count": 4,
+        "avg_word_length": 5.75
+      },
+      "corrected_stats": {
+        "char_count": 26,
+        "word_count": 4,
+        "avg_word_length": 5.75
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_066",
+      "original_summary": "P. robbinged dead orders.",
+      "corrected_summary": "P. robbinged dead orders.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 25,
+        "word_count": 4,
+        "avg_word_length": 5.5
+      },
+      "corrected_stats": {
+        "char_count": 25,
+        "word_count": 4,
+        "avg_word_length": 5.5
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_067",
+      "original_summary": "Appellant filedded learned appeal.",
+      "corrected_summary": "Appellant filed learned appeal.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "filedded",
+          "correction": "filed",
+          "position": 10
+        }
+      ],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_068",
+      "original_summary": "Trial examinedded alleged identity.",
+      "corrected_summary": "A trial examined alleged identity.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "examinedded",
+          "correction": "examined",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "Trial",
+          "correction": "A trial",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 34,
+        "word_count": 5,
+        "avg_word_length": 6.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_069",
+      "original_summary": "Presence recovenaed huge quantity.",
+      "corrected_summary": "A presence recovenaed huge quantity.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Presence",
+          "correction": "A presence",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 5,
+        "avg_word_length": 6.4
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_070",
+      "original_summary": "Appeal filedded instant appeal.",
+      "corrected_summary": "An appeal filed instant appeal.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "filedded",
+          "correction": "filed",
+          "position": 7
+        },
+        {
+          "type": "article_insertion",
+          "original": "Appeal",
+          "correction": "An appeal",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "corrected_stats": {
+        "char_count": 31,
+        "word_count": 5,
+        "avg_word_length": 5.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_071",
+      "original_summary": "C investigatinged real papers.",
+      "corrected_summary": "A c investigatinged real papers.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "C",
+          "correction": "A c",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 5,
+        "avg_word_length": 5.6
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_072",
+      "original_summary": "State hearinged reasonable appeal.",
+      "corrected_summary": "A state hearinged reasonable appeal.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "State",
+          "correction": "A state",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 5,
+        "avg_word_length": 6.4
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_073",
+      "original_summary": "Custody contendedded fatal PC.",
+      "corrected_summary": "Custody contended fatal PC.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "contendedded",
+          "correction": "contended",
+          "position": 8
+        }
+      ],
+      "original_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "corrected_stats": {
+        "char_count": 27,
+        "word_count": 4,
+        "avg_word_length": 6.0
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_074",
+      "original_summary": "Trial committedded 8-0 sweet.",
+      "corrected_summary": "A trial committed 8-0 sweet.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "Trial",
+          "correction": "A trial",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "corrected_stats": {
+        "char_count": 28,
+        "word_count": 5,
+        "avg_word_length": 4.8
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_075",
+      "original_summary": "Dinner arguedded independent Deputy.",
+      "corrected_summary": "A dinner argued independent Deputy.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "arguedded",
+          "correction": "argued",
+          "position": 7
+        },
+        {
+          "type": "article_insertion",
+          "original": "Dinner",
+          "correction": "A dinner",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "corrected_stats": {
+        "char_count": 35,
+        "word_count": 5,
+        "avg_word_length": 6.2
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_076",
+      "original_summary": "Day stressedded defective b.",
+      "corrected_summary": "Day stressed defective b.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "stressedded",
+          "correction": "stressed",
+          "position": 4
+        }
+      ],
+      "original_stats": {
+        "char_count": 28,
+        "word_count": 4,
+        "avg_word_length": 6.25
+      },
+      "corrected_stats": {
+        "char_count": 25,
+        "word_count": 4,
+        "avg_word_length": 5.5
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_077",
+      "original_summary": "Orissa observedded able hilt.",
+      "corrected_summary": "Orissa observed able hilt.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "observedded",
+          "correction": "observed",
+          "position": 7
+        }
+      ],
+      "original_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "corrected_stats": {
+        "char_count": 26,
+        "word_count": 4,
+        "avg_word_length": 5.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_078",
+      "original_summary": "Petition filedded mandatory petitioners.",
+      "corrected_summary": "A petition filed mandatory petitioners.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "filedded",
+          "correction": "filed",
+          "position": 9
+        },
+        {
+          "type": "article_insertion",
+          "original": "Petition",
+          "correction": "A petition",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 40,
+        "word_count": 4,
+        "avg_word_length": 9.25
+      },
+      "corrected_stats": {
+        "char_count": 39,
+        "word_count": 5,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_079",
+      "original_summary": "Court vested dispossessed occupies.",
+      "corrected_summary": "A court vested dispossessed occupies.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Court",
+          "correction": "A court",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 5,
+        "avg_word_length": 6.6
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_080",
+      "original_summary": "Verses hoed basic reward.",
+      "corrected_summary": "Verses hoed basic reward.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 25,
+        "word_count": 4,
+        "avg_word_length": 5.5
+      },
+      "corrected_stats": {
+        "char_count": 25,
+        "word_count": 4,
+        "avg_word_length": 5.5
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_081",
+      "original_summary": "~ meritsed PLD Zafar.",
+      "corrected_summary": "~ meritsed PLD Zafar.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 21,
+        "word_count": 4,
+        "avg_word_length": 4.5
+      },
+      "corrected_stats": {
+        "char_count": 21,
+        "word_count": 4,
+        "avg_word_length": 4.5
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_082",
+      "original_summary": "Barrister determined self-inflicted State.",
+      "corrected_summary": "Barrister determined self-inflicted State.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 42,
+        "word_count": 4,
+        "avg_word_length": 9.75
+      },
+      "corrected_stats": {
+        "char_count": 42,
+        "word_count": 4,
+        "avg_word_length": 9.75
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_083",
+      "original_summary": "Court filedded general merits.",
+      "corrected_summary": "A court filed general merits.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "filedded",
+          "correction": "filed",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "Court",
+          "correction": "A court",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "corrected_stats": {
+        "char_count": 29,
+        "word_count": 5,
+        "avg_word_length": 5.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_084",
+      "original_summary": "Muhammad committedded logical place.",
+      "corrected_summary": "Muhammad committed logical place.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 9
+        }
+      ],
+      "original_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "corrected_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_085",
+      "original_summary": "Mughul pendinged conscious papers.",
+      "corrected_summary": "Mughul pendinged conscious papers.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_086",
+      "original_summary": "State summarizedded right b.",
+      "corrected_summary": "A state summarized right b.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "summarizedded",
+          "correction": "summarized",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "State",
+          "correction": "A state",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 28,
+        "word_count": 4,
+        "avg_word_length": 6.25
+      },
+      "corrected_stats": {
+        "char_count": 27,
+        "word_count": 5,
+        "avg_word_length": 4.6
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_087",
+      "original_summary": "C investigatinged real signatures.",
+      "corrected_summary": "A c investigatinged real signatures.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "C",
+          "correction": "A c",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 5,
+        "avg_word_length": 6.4
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_088",
+      "original_summary": "Appellant attachedded present signatures.",
+      "corrected_summary": "An appellant attached present signatures.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "attachedded",
+          "correction": "attached",
+          "position": 10
+        },
+        {
+          "type": "article_insertion",
+          "original": "Appellant",
+          "correction": "An appellant",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "corrected_stats": {
+        "char_count": 41,
+        "word_count": 5,
+        "avg_word_length": 7.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_089",
+      "original_summary": "Counsel inferred level acceptance.",
+      "corrected_summary": "Counsel inferred level acceptance.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_090",
+      "original_summary": "Act submittedded right acquisition.",
+      "corrected_summary": "Act submitted right acquisition.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "submittedded",
+          "correction": "submitted",
+          "position": 4
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_091",
+      "original_summary": "Direction answeringed general Islam..",
+      "corrected_summary": "A direction answeringed general Islam..",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Direction",
+          "correction": "A direction",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 39,
+        "word_count": 5,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_092",
+      "original_summary": "Principle attaininged minimum consummation.",
+      "corrected_summary": "A principle attaininged minimum consummation.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Principle",
+          "correction": "A principle",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 43,
+        "word_count": 4,
+        "avg_word_length": 10.0
+      },
+      "corrected_stats": {
+        "char_count": 45,
+        "word_count": 5,
+        "avg_word_length": 8.2
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_093",
+      "original_summary": "Hearing contendedded logical testimonies.",
+      "corrected_summary": "A hearing contended logical testimonies.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "contendedded",
+          "correction": "contended",
+          "position": 8
+        },
+        {
+          "type": "article_insertion",
+          "original": "Hearing",
+          "correction": "A hearing",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "corrected_stats": {
+        "char_count": 40,
+        "word_count": 5,
+        "avg_word_length": 7.2
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_094",
+      "original_summary": "Favor committedded left place.",
+      "corrected_summary": "A favor committed left place.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "Favor",
+          "correction": "A favor",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "corrected_stats": {
+        "char_count": 29,
+        "word_count": 5,
+        "avg_word_length": 5.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_095",
+      "original_summary": "Dismissal concluded compliant State.",
+      "corrected_summary": "A dismissal concluded compliant State.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Dismissal",
+          "correction": "A dismissal",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "corrected_stats": {
+        "char_count": 38,
+        "word_count": 5,
+        "avg_word_length": 6.8
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_096",
+      "original_summary": "Persons presented false whereas.",
+      "corrected_summary": "Persons presented false whereas.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_097",
+      "original_summary": "Process examininged sufficient time.",
+      "corrected_summary": "A process examininged sufficient time.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Process",
+          "correction": "A process",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "corrected_stats": {
+        "char_count": 38,
+        "word_count": 5,
+        "avg_word_length": 6.8
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_098",
+      "original_summary": "Qamar arguedded independent strength.",
+      "corrected_summary": "Qamar argued independent strength.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "arguedded",
+          "correction": "argued",
+          "position": 6
+        }
+      ],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_099",
+      "original_summary": "Report lodginged fatal time.",
+      "corrected_summary": "A report lodginged fatal time.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Report",
+          "correction": "A report",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 28,
+        "word_count": 4,
+        "avg_word_length": 6.25
+      },
+      "corrected_stats": {
+        "char_count": 30,
+        "word_count": 5,
+        "avg_word_length": 5.2
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_100",
+      "original_summary": "“ claimedded present recoveries.",
+      "corrected_summary": "“ claimed present recoveries.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "claimedded",
+          "correction": "claimed",
+          "position": 2
+        }
+      ],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "improvement_score": 0.1
+    },
+    {
+      "case_id": "SCP_2025_101",
+      "original_summary": "Appellant sentencedded present sub-sections.",
+      "corrected_summary": "Appellant sentenced present sub-sections.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "sentencedded",
+          "correction": "sentenced",
+          "position": 10
+        }
+      ],
+      "original_stats": {
+        "char_count": 44,
+        "word_count": 4,
+        "avg_word_length": 10.25
+      },
+      "corrected_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_102",
+      "original_summary": "Record pressinged appellate merits.",
+      "corrected_summary": "Record pressinged appellate merits.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_103",
+      "original_summary": "Fact arguedded admitted quantity.",
+      "corrected_summary": "A fact argued admitted quantity.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "arguedded",
+          "correction": "argued",
+          "position": 5
+        },
+        {
+          "type": "article_insertion",
+          "original": "Fact",
+          "correction": "A fact",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 5,
+        "avg_word_length": 5.6
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_104",
+      "original_summary": "IO witnessessed Vaginal objects.",
+      "corrected_summary": "IO witnessessed Vaginal objects.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_105",
+      "original_summary": "Time admittedded admitted ~.",
+      "corrected_summary": "A time admitted ~.",
+      "num_corrections": 3,
+      "correction_types": [
+        "repeated_word",
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "admittedded",
+          "correction": "admitted",
+          "position": 5
+        },
+        {
+          "type": "repeated_word",
+          "original": "admitted admitted",
+          "correction": "admitted",
+          "position": 5
+        },
+        {
+          "type": "article_insertion",
+          "original": "Time",
+          "correction": "A time",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 28,
+        "word_count": 4,
+        "avg_word_length": 6.25
+      },
+      "corrected_stats": {
+        "char_count": 18,
+        "word_count": 4,
+        "avg_word_length": 3.75
+      },
+      "improvement_score": 0.6
+    },
+    {
+      "case_id": "SCP_2025_106",
+      "original_summary": "Person incorporated learned list.",
+      "corrected_summary": "Person incorporated learned list.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "corrected_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_107",
+      "original_summary": "Information admittedded present time.",
+      "corrected_summary": "An information admitted present time.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "admittedded",
+          "correction": "admitted",
+          "position": 12
+        },
+        {
+          "type": "article_insertion",
+          "original": "Information",
+          "correction": "An information",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 5,
+        "avg_word_length": 6.6
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_108",
+      "original_summary": "Ghulam committedded instant Mahram.",
+      "corrected_summary": "Ghulam committed instant Mahram.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 7
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_109",
+      "original_summary": "Charge committedded present state.",
+      "corrected_summary": "A charge committed present state.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 7
+        },
+        {
+          "type": "article_insertion",
+          "original": "Charge",
+          "correction": "A charge",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 33,
+        "word_count": 5,
+        "avg_word_length": 5.8
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_110",
+      "original_summary": "Charge hearinged accused Najeebullah.",
+      "corrected_summary": "A charge hearinged accused Najeebullah.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Charge",
+          "correction": "A charge",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 39,
+        "word_count": 5,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_111",
+      "original_summary": "Purdah relaxedded -19domestic women.",
+      "corrected_summary": "Purdah relaxed -19domestic women.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "relaxedded",
+          "correction": "relaxed",
+          "position": 7
+        }
+      ],
+      "original_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "corrected_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_112",
+      "original_summary": "Sub-section tked dire purposes.",
+      "corrected_summary": "A sub-section tked dire purposes.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Sub",
+          "correction": "A sub",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "corrected_stats": {
+        "char_count": 33,
+        "word_count": 5,
+        "avg_word_length": 5.8
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_113",
+      "original_summary": "Syed tracedded entire IO.",
+      "corrected_summary": "Syed traced entire IO.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "tracedded",
+          "correction": "traced",
+          "position": 5
+        }
+      ],
+      "original_stats": {
+        "char_count": 25,
+        "word_count": 4,
+        "avg_word_length": 5.5
+      },
+      "corrected_stats": {
+        "char_count": 22,
+        "word_count": 4,
+        "avg_word_length": 4.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_114",
+      "original_summary": "Full committedded appellant time.",
+      "corrected_summary": "Full committed appellant time.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 5
+        }
+      ],
+      "original_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "corrected_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_115",
+      "original_summary": "Discrepancies wearinged confessional operation.",
+      "corrected_summary": "Discrepancies wearinged confessional operation.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 47,
+        "word_count": 4,
+        "avg_word_length": 11.0
+      },
+      "corrected_stats": {
+        "char_count": 47,
+        "word_count": 4,
+        "avg_word_length": 11.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_116",
+      "original_summary": "Memo admittedded impugned Suffice.",
+      "corrected_summary": "Memo admitted impugned Suffice.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "admittedded",
+          "correction": "admitted",
+          "position": 5
+        }
+      ],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_117",
+      "original_summary": "Night arguedded alleged Aqib.",
+      "corrected_summary": "A night argued alleged Aqib.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "arguedded",
+          "correction": "argued",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "Night",
+          "correction": "A night",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "corrected_stats": {
+        "char_count": 28,
+        "word_count": 5,
+        "avg_word_length": 4.8
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_118",
+      "original_summary": "Saddam committedded present Ramzan.",
+      "corrected_summary": "Saddam committed present Ramzan.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 7
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_119",
+      "original_summary": "Complainant filedded present weapon.",
+      "corrected_summary": "A complainant filed present weapon.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "filedded",
+          "correction": "filed",
+          "position": 12
+        },
+        {
+          "type": "article_insertion",
+          "original": "Complainant",
+          "correction": "A complainant",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "corrected_stats": {
+        "char_count": 35,
+        "word_count": 5,
+        "avg_word_length": 6.2
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_120",
+      "original_summary": "Record transpiressed borg place.",
+      "corrected_summary": "A record transpiressed borg place.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Record",
+          "correction": "A record",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 34,
+        "word_count": 5,
+        "avg_word_length": 6.0
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_121",
+      "original_summary": "Judgment determined High paragraph-2.",
+      "corrected_summary": "Judgment determined High paragraph-2.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_122",
+      "original_summary": "Investigation committedded present pleas.",
+      "corrected_summary": "An investigation committed present pleas.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 14
+        },
+        {
+          "type": "article_insertion",
+          "original": "Investigation",
+          "correction": "An investigation",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "corrected_stats": {
+        "char_count": 41,
+        "word_count": 5,
+        "avg_word_length": 7.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_123",
+      "original_summary": "Bail renderedded present consistency.",
+      "corrected_summary": "A bail rendered present consistency.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "renderedded",
+          "correction": "rendered",
+          "position": 5
+        },
+        {
+          "type": "article_insertion",
+          "original": "Bail",
+          "correction": "A bail",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 5,
+        "avg_word_length": 6.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_124",
+      "original_summary": "MALIK registeredded exceptional Waqas.",
+      "corrected_summary": "A malik registered exceptional Waqas.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "registeredded",
+          "correction": "registered",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "MALIK",
+          "correction": "A malik",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 38,
+        "word_count": 4,
+        "avg_word_length": 8.75
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 5,
+        "avg_word_length": 6.6
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_125",
+      "original_summary": "Petitioner arguedded present Boat.",
+      "corrected_summary": "A petitioner argued present Boat.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "arguedded",
+          "correction": "argued",
+          "position": 11
+        },
+        {
+          "type": "article_insertion",
+          "original": "Petitioner",
+          "correction": "A petitioner",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 33,
+        "word_count": 5,
+        "avg_word_length": 5.8
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_126",
+      "original_summary": "Prosecution established investigating FSL.",
+      "corrected_summary": "A prosecution established investigating FSL.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Prosecution",
+          "correction": "A prosecution",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 42,
+        "word_count": 4,
+        "avg_word_length": 9.75
+      },
+      "corrected_stats": {
+        "char_count": 44,
+        "word_count": 5,
+        "avg_word_length": 8.0
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_127",
+      "original_summary": "T. failedded present coat.",
+      "corrected_summary": "T. failed present coat.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "failedded",
+          "correction": "failed",
+          "position": 3
+        }
+      ],
+      "original_stats": {
+        "char_count": 26,
+        "word_count": 4,
+        "avg_word_length": 5.75
+      },
+      "corrected_stats": {
+        "char_count": 23,
+        "word_count": 4,
+        "avg_word_length": 5.0
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_128",
+      "original_summary": "Foundation registeredded direct nexus.",
+      "corrected_summary": "A foundation registered direct nexus.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "registeredded",
+          "correction": "registered",
+          "position": 11
+        },
+        {
+          "type": "article_insertion",
+          "original": "Foundation",
+          "correction": "A foundation",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 38,
+        "word_count": 4,
+        "avg_word_length": 8.75
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 5,
+        "avg_word_length": 6.6
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_129",
+      "original_summary": "High saidded pre-arrest Lahore.",
+      "corrected_summary": "High saidded pre-arrest Lahore.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "corrected_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_130",
+      "original_summary": "Counsel arguedded supplementary bail.",
+      "corrected_summary": "Counsel argued supplementary bail.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "arguedded",
+          "correction": "argued",
+          "position": 8
+        }
+      ],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_131",
+      "original_summary": "Prosecutor admittedded above-mentioned time.",
+      "corrected_summary": "A prosecutor admitted above-mentioned time.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "admittedded",
+          "correction": "admitted",
+          "position": 11
+        },
+        {
+          "type": "article_insertion",
+          "original": "Prosecutor",
+          "correction": "A prosecutor",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 44,
+        "word_count": 4,
+        "avg_word_length": 10.25
+      },
+      "corrected_stats": {
+        "char_count": 43,
+        "word_count": 5,
+        "avg_word_length": 7.8
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_132",
+      "original_summary": "Framework pendinged alleged State.",
+      "corrected_summary": "A framework pendinged alleged State.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Framework",
+          "correction": "A framework",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 34,
+        "word_count": 4,
+        "avg_word_length": 7.75
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 5,
+        "avg_word_length": 6.4
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_133",
+      "original_summary": "NAB assertedded bona consideration.",
+      "corrected_summary": "NAB asserted bona consideration.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "assertedded",
+          "correction": "asserted",
+          "position": 4
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_134",
+      "original_summary": "A. arguedded impugned time.",
+      "corrected_summary": "A. argued impugned time.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "arguedded",
+          "correction": "argued",
+          "position": 3
+        }
+      ],
+      "original_stats": {
+        "char_count": 27,
+        "word_count": 4,
+        "avg_word_length": 6.0
+      },
+      "corrected_stats": {
+        "char_count": 24,
+        "word_count": 4,
+        "avg_word_length": 5.25
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_135",
+      "original_summary": "Judgment allowsed appellate applications.",
+      "corrected_summary": "Judgment allowsed appellate applications.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "corrected_stats": {
+        "char_count": 41,
+        "word_count": 4,
+        "avg_word_length": 9.5
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_136",
+      "original_summary": "Custody dominated female influence.",
+      "corrected_summary": "A custody dominated female influence.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Custody",
+          "correction": "A custody",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 5,
+        "avg_word_length": 6.6
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_137",
+      "original_summary": "Manner seekked subsequent list.",
+      "corrected_summary": "Manner seekked subsequent list.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "corrected_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_138",
+      "original_summary": "Matter deliverred subsequent Shaikh.",
+      "corrected_summary": "Matter deliverred subsequent Shaikh.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_139",
+      "original_summary": "Term marksed independent time.",
+      "corrected_summary": "A term marksed independent time.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Term",
+          "correction": "A term",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 5,
+        "avg_word_length": 5.6
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_140",
+      "original_summary": "Period reducedded alleged time.",
+      "corrected_summary": "A period reduced alleged time.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "reducedded",
+          "correction": "reduced",
+          "position": 7
+        },
+        {
+          "type": "article_insertion",
+          "original": "Period",
+          "correction": "A period",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "corrected_stats": {
+        "char_count": 30,
+        "word_count": 5,
+        "avg_word_length": 5.2
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_141",
+      "original_summary": "Petitioner regrettedded High Tribunal.",
+      "corrected_summary": "A petitioner regretted High Tribunal.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "regrettedded",
+          "correction": "regretted",
+          "position": 11
+        },
+        {
+          "type": "article_insertion",
+          "original": "Petitioner",
+          "correction": "A petitioner",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 38,
+        "word_count": 4,
+        "avg_word_length": 8.75
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 5,
+        "avg_word_length": 6.6
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_142",
+      "original_summary": "Decree-holder filedded / Executing.",
+      "corrected_summary": "A decree-holder filed / Executing.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "filedded",
+          "correction": "filed",
+          "position": 14
+        },
+        {
+          "type": "article_insertion",
+          "original": "Decree",
+          "correction": "A decree",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 34,
+        "word_count": 5,
+        "avg_word_length": 6.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_143",
+      "original_summary": "Court surrenderred admitted prompt.",
+      "corrected_summary": "A court surrenderred admitted prompt.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Court",
+          "correction": "A court",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 5,
+        "avg_word_length": 6.6
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_144",
+      "original_summary": "Court resolvedded ancillary Mediator.",
+      "corrected_summary": "A court resolved ancillary Mediator.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "resolvedded",
+          "correction": "resolved",
+          "position": 6
+        },
+        {
+          "type": "article_insertion",
+          "original": "Court",
+          "correction": "A court",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 5,
+        "avg_word_length": 6.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_145",
+      "original_summary": "ETP enforcinged High purposes.",
+      "corrected_summary": "ETP enforcinged High purposes.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "corrected_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_146",
+      "original_summary": "Question limitedded appellate Inland.",
+      "corrected_summary": "A question limited appellate Inland.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "limitedded",
+          "correction": "limited",
+          "position": 9
+        },
+        {
+          "type": "article_insertion",
+          "original": "Question",
+          "correction": "A question",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 5,
+        "avg_word_length": 6.4
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_147",
+      "original_summary": "Trial setsed ex-parte IX.",
+      "corrected_summary": "A trial setsed ex-parte IX.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Trial",
+          "correction": "A trial",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 25,
+        "word_count": 4,
+        "avg_word_length": 5.5
+      },
+      "corrected_stats": {
+        "char_count": 27,
+        "word_count": 5,
+        "avg_word_length": 4.6
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_148",
+      "original_summary": "Possibility possessessed subsequent appeal.",
+      "corrected_summary": "A possibility possessessed subsequent appeal.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Possibility",
+          "correction": "A possibility",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 43,
+        "word_count": 4,
+        "avg_word_length": 10.0
+      },
+      "corrected_stats": {
+        "char_count": 45,
+        "word_count": 5,
+        "avg_word_length": 8.2
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_149",
+      "original_summary": "Dr. whereinned High time.",
+      "corrected_summary": "Dr. whereinned High time.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 25,
+        "word_count": 4,
+        "avg_word_length": 5.5
+      },
+      "corrected_stats": {
+        "char_count": 25,
+        "word_count": 4,
+        "avg_word_length": 5.5
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_150",
+      "original_summary": "Vires arguedded contractual time.",
+      "corrected_summary": "Vires argued contractual time.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "arguedded",
+          "correction": "argued",
+          "position": 6
+        }
+      ],
+      "original_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "corrected_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_151",
+      "original_summary": "Nikahnama reproducedded hofu purposes.",
+      "corrected_summary": "Nikahnama reproduced hofu purposes.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "reproducedded",
+          "correction": "reproduced",
+          "position": 10
+        }
+      ],
+      "original_stats": {
+        "char_count": 38,
+        "word_count": 4,
+        "avg_word_length": 8.75
+      },
+      "corrected_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_152",
+      "original_summary": "High deniedded of- ex-employees.",
+      "corrected_summary": "High denied of- ex-employees.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "deniedded",
+          "correction": "denied",
+          "position": 5
+        }
+      ],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_153",
+      "original_summary": "Excise aidsed false delinquent.",
+      "corrected_summary": "Excise aidsed false delinquent.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "corrected_stats": {
+        "char_count": 31,
+        "word_count": 4,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_154",
+      "original_summary": "Appeals arguedded ’ price.",
+      "corrected_summary": "Appeals argued ’ price.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "arguedded",
+          "correction": "argued",
+          "position": 8
+        }
+      ],
+      "original_stats": {
+        "char_count": 26,
+        "word_count": 4,
+        "avg_word_length": 5.75
+      },
+      "corrected_stats": {
+        "char_count": 23,
+        "word_count": 4,
+        "avg_word_length": 5.0
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_155",
+      "original_summary": "Brevity decided common Inland.",
+      "corrected_summary": "Brevity decided common Inland.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "corrected_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_156",
+      "original_summary": "Matter deviated prolonged cavil.",
+      "corrected_summary": "Matter deviated prolonged cavil.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 4,
+        "avg_word_length": 7.25
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_157",
+      "original_summary": "Fact learnedded independent petitioners.",
+      "corrected_summary": "A fact learned independent petitioners.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "learnedded",
+          "correction": "learned",
+          "position": 5
+        },
+        {
+          "type": "article_insertion",
+          "original": "Fact",
+          "correction": "A fact",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 40,
+        "word_count": 4,
+        "avg_word_length": 9.25
+      },
+      "corrected_stats": {
+        "char_count": 39,
+        "word_count": 5,
+        "avg_word_length": 7.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_158",
+      "original_summary": "PW-3 committedded edie dissolution.",
+      "corrected_summary": "A pw-3 committed edie dissolution.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 5
+        },
+        {
+          "type": "article_insertion",
+          "original": "PW-3",
+          "correction": "A pw-3",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 35,
+        "word_count": 4,
+        "avg_word_length": 8.0
+      },
+      "corrected_stats": {
+        "char_count": 34,
+        "word_count": 5,
+        "avg_word_length": 6.0
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_159",
+      "original_summary": "Role committedded firearm petitioners.",
+      "corrected_summary": "A role committed firearm petitioners.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "committedded",
+          "correction": "committed",
+          "position": 5
+        },
+        {
+          "type": "article_insertion",
+          "original": "Role",
+          "correction": "A role",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 38,
+        "word_count": 4,
+        "avg_word_length": 8.75
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 5,
+        "avg_word_length": 6.6
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_160",
+      "original_summary": "Counsel landedded right identity.",
+      "corrected_summary": "Counsel landed right identity.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "landedded",
+          "correction": "landed",
+          "position": 8
+        }
+      ],
+      "original_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "corrected_stats": {
+        "char_count": 30,
+        "word_count": 4,
+        "avg_word_length": 6.75
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_161",
+      "original_summary": "Sumaira basedded concurrent petitioners.",
+      "corrected_summary": "Sumaira based concurrent petitioners.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "basedded",
+          "correction": "based",
+          "position": 8
+        }
+      ],
+      "original_stats": {
+        "char_count": 40,
+        "word_count": 4,
+        "avg_word_length": 9.25
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "improvement_score": 0.4
+    },
+    {
+      "case_id": "SCP_2025_162",
+      "original_summary": "View landedded deliberate Lahore.",
+      "corrected_summary": "A view landed deliberate Lahore.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "landedded",
+          "correction": "landed",
+          "position": 5
+        },
+        {
+          "type": "article_insertion",
+          "original": "View",
+          "correction": "A view",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 33,
+        "word_count": 4,
+        "avg_word_length": 7.5
+      },
+      "corrected_stats": {
+        "char_count": 32,
+        "word_count": 5,
+        "avg_word_length": 5.6
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_163",
+      "original_summary": "P. interceptedded empty time.",
+      "corrected_summary": "A p. intercepted empty time.",
+      "num_corrections": 2,
+      "correction_types": [
+        "repeated_suffix",
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "interceptedded",
+          "correction": "intercepted",
+          "position": 3
+        },
+        {
+          "type": "article_insertion",
+          "original": "P.",
+          "correction": "A p.",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 29,
+        "word_count": 4,
+        "avg_word_length": 6.5
+      },
+      "corrected_stats": {
+        "char_count": 28,
+        "word_count": 5,
+        "avg_word_length": 4.8
+      },
+      "improvement_score": 0.5
+    },
+    {
+      "case_id": "SCP_2025_164",
+      "original_summary": "Noise hearinged abovementioned place.",
+      "corrected_summary": "Noise hearinged abovementioned place.",
+      "num_corrections": 0,
+      "correction_types": [],
+      "corrections_applied": [],
+      "original_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "corrected_stats": {
+        "char_count": 37,
+        "word_count": 4,
+        "avg_word_length": 8.5
+      },
+      "improvement_score": 0.0
+    },
+    {
+      "case_id": "SCP_2025_165",
+      "original_summary": "Involvement saidded consistent petitioners.",
+      "corrected_summary": "An involvement saidded consistent petitioners.",
+      "num_corrections": 1,
+      "correction_types": [
+        "article_insertion"
+      ],
+      "corrections_applied": [
+        {
+          "type": "article_insertion",
+          "original": "Involvement",
+          "correction": "An involvement",
+          "position": 0
+        }
+      ],
+      "original_stats": {
+        "char_count": 43,
+        "word_count": 4,
+        "avg_word_length": 10.0
+      },
+      "corrected_stats": {
+        "char_count": 46,
+        "word_count": 5,
+        "avg_word_length": 8.4
+      },
+      "improvement_score": 0.6000000000000001
+    },
+    {
+      "case_id": "SCP_2025_166",
+      "original_summary": "Counsel establishedded punishable time.",
+      "corrected_summary": "Counsel established punishable time.",
+      "num_corrections": 1,
+      "correction_types": [
+        "repeated_suffix"
+      ],
+      "corrections_applied": [
+        {
+          "type": "repeated_suffix",
+          "original": "establishedded",
+          "correction": "established",
+          "position": 8
+        }
+      ],
+      "original_stats": {
+        "char_count": 39,
+        "word_count": 4,
+        "avg_word_length": 9.0
+      },
+      "corrected_stats": {
+        "char_count": 36,
+        "word_count": 4,
+        "avg_word_length": 8.25
+      },
+      "improvement_score": 0.4
+    }
+  ]
+}

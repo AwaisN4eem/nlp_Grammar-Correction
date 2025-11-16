@@ -1,0 +1,17 @@
+# Assignment 3 - Requirements
+# Python 3.8+
+
+# Core dependencies
+numpy>=1.21.0
+nltk>=3.8.0
+
+# Grammar correction
+language-tool-python>=2.7.1
+spacy>=3.5.0
+
+# Optional: spaCy English model (install separately)
+# python -m spacy download en_core_web_sm
+
+# For better performance (optional)
+# scikit-learn>=1.0.0  # For efficient similarity computations
+

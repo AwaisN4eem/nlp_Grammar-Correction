@@ -1,0 +1,997 @@
+{
+  "timestamp": "2025-11-09 00:52:50",
+  "num_documents": 165,
+  "embedding_dim": 50,
+  "documents": [
+    {
+      "case_id": "SCP_2025_002",
+      "num_sentences": 183,
+      "num_words": 6019,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR ..."
+    },
+    {
+      "case_id": "SCP_2025_003",
+      "num_sentences": 384,
+      "num_words": 6263,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/REVISIONAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR ..."
+    },
+    {
+      "case_id": "SCP_2025_004",
+      "num_sentences": 73,
+      "num_words": 1119,
+      "text_preview": "Criminal Appeal No. 10/P of 2014 IN THE FEDERAL SHARIAT COURTOF PAKISTAN (Appellate/ Revisional Juri..."
+    },
+    {
+      "case_id": "SCP_2025_005",
+      "num_sentences": 168,
+      "num_words": 4994,
+      "text_preview": "* IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE DR. FIDA MUHAMMAD KHAN M..."
+    },
+    {
+      "case_id": "SCP_2025_006",
+      "num_sentences": 156,
+      "num_words": 2788,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate/ Revisional Jurisdiction) PRESENT MR. JUSTICE SY..."
+    },
+    {
+      "case_id": "SCP_2025_007",
+      "num_sentences": 129,
+      "num_words": 2074,
+      "text_preview": "_ IN THE FEDERAL SHARIAT COURT. (Appellate/Revisional J urisdiction) ) PRESENT | MR. JUSTICE MUHAMMA..."
+    },
+    {
+      "case_id": "SCP_2025_008",
+      "num_sentences": 298,
+      "num_words": 8141,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (Appellate /Revisional Jurisdiction) PRESENT: MR. JUSTICE MUHAMMAD NOOR..."
+    },
+    {
+      "case_id": "SCP_2025_009",
+      "num_sentences": 65,
+      "num_words": 917,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEEF J..."
+    },
+    {
+      "case_id": "SCP_2025_010",
+      "num_sentences": 472,
+      "num_words": 10669,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (Appellate/Revisional Jurisdiction) PRESENT: MR. JUSTICE IQBAL HAMEEDUR..."
+    },
+    {
+      "case_id": "SCP_2025_011",
+      "num_sentences": 55,
+      "num_words": 1659,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR ..."
+    },
+    {
+      "case_id": "SCP_2025_012",
+      "num_sentences": 63,
+      "num_words": 1747,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEEF J..."
+    },
+    {
+      "case_id": "SCP_2025_013",
+      "num_sentences": 29,
+      "num_words": 559,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEEF J..."
+    },
+    {
+      "case_id": "SCP_2025_014",
+      "num_sentences": 138,
+      "num_words": 2807,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/ REVISIONAL JURISDICTION) PRESENT: MR. JUSTICE KHADIM HUSSAI..."
+    },
+    {
+      "case_id": "SCP_2025_015",
+      "num_sentences": 572,
+      "num_words": 12411,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (Appellate/Revisional Jurisdiction) PRESENT: MR. JUSTICE IQBAL HAMEEDUR..."
+    },
+    {
+      "case_id": "SCP_2025_016",
+      "num_sentences": 232,
+      "num_words": 4583,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEF J..."
+    },
+    {
+      "case_id": "SCP_2025_017",
+      "num_sentences": 343,
+      "num_words": 8145,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEF J..."
+    },
+    {
+      "case_id": "SCP_2025_018",
+      "num_sentences": 119,
+      "num_words": 1980,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEF J..."
+    },
+    {
+      "case_id": "SCP_2025_019",
+      "num_sentences": 59,
+      "num_words": 1463,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (REVISIONAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMMAD ANWER C..."
+    },
+    {
+      "case_id": "SCP_2025_020",
+      "num_sentences": 176,
+      "num_words": 3595,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEF J..."
+    },
+    {
+      "case_id": "SCP_2025_021",
+      "num_sentences": 138,
+      "num_words": 2607,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/REVISIONAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMM..."
+    },
+    {
+      "case_id": "SCP_2025_022",
+      "num_sentences": 182,
+      "num_words": 4055,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR ..."
+    },
+    {
+      "case_id": "SCP_2025_023",
+      "num_sentences": 274,
+      "num_words": 5570,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMMAD ANWER, AC..."
+    },
+    {
+      "case_id": "SCP_2025_024",
+      "num_sentences": 99,
+      "num_words": 1956,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEEF ..."
+    },
+    {
+      "case_id": "SCP_2025_025",
+      "num_sentences": 134,
+      "num_words": 2797,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/ REVISIONAL JURISDICTION) PRESENT: MR. JUSTICE KHADIM HUSSAI..."
+    },
+    {
+      "case_id": "SCP_2025_026",
+      "num_sentences": 166,
+      "num_words": 3313,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMMAD ANWER Cr..."
+    },
+    {
+      "case_id": "SCP_2025_027",
+      "num_sentences": 1346,
+      "num_words": 34276,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMM..."
+    },
+    {
+      "case_id": "SCP_2025_028",
+      "num_sentences": 39,
+      "num_words": 779,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR RAHMAN, CHIE..."
+    },
+    {
+      "case_id": "SCP_2025_029",
+      "num_sentences": 147,
+      "num_words": 2167,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEF J..."
+    },
+    {
+      "case_id": "SCP_2025_030",
+      "num_sentences": 78,
+      "num_words": 1699,
+      "text_preview": "ORDER SHEET IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Original Jurisdiction) Shariat Petition No. 11..."
+    },
+    {
+      "case_id": "SCP_2025_031",
+      "num_sentences": 128,
+      "num_words": 3922,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR RAHMAN, CHIE..."
+    },
+    {
+      "case_id": "SCP_2025_032",
+      "num_sentences": 70,
+      "num_words": 1981,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR ..."
+    },
+    {
+      "case_id": "SCP_2025_033",
+      "num_sentences": 127,
+      "num_words": 3486,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMMAD ANWER, AC..."
+    },
+    {
+      "case_id": "SCP_2025_034",
+      "num_sentences": 552,
+      "num_words": 14641,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMMAD ANWER, AC..."
+    },
+    {
+      "case_id": "SCP_2025_035",
+      "num_sentences": 3565,
+      "num_words": 70453,
+      "text_preview": "Shariat Petition No. 30-L of 1991 & All other 81 connected matters relating to Riba/ Interest IN THE..."
+    },
+    {
+      "case_id": "SCP_2025_036",
+      "num_sentences": 58,
+      "num_words": 1304,
+      "text_preview": "Shariat Petition No. 3/I of 2021 IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Original Jurisdiction) Pr..."
+    },
+    {
+      "case_id": "SCP_2025_037",
+      "num_sentences": 3613,
+      "num_words": 70275,
+      "text_preview": "oh 2 Shariat Petition No. 30-L of 1991 & All other 81 connected matters relating to Riba/ Interest I..."
+    },
+    {
+      "case_id": "SCP_2025_038",
+      "num_sentences": 203,
+      "num_words": 10058,
+      "text_preview": "wall pdlual GtauSly ccullac 6 ch Bldg (cela oil ey) | »..: UA Utlus Cas Galen (5 jilfine ) gh AS Gut..."
+    },
+    {
+      "case_id": "SCP_2025_039",
+      "num_sentences": 194,
+      "num_words": 7457,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CH..."
+    },
+    {
+      "case_id": "SCP_2025_040",
+      "num_sentences": 101,
+      "num_words": 2991,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/ REVISIONAL JURISDICTION) PRESENT: MR. JUSTICE KHADIM HUSSAI..."
+    },
+    {
+      "case_id": "SCP_2025_041",
+      "num_sentences": 143,
+      "num_words": 4027,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE KHADIM HUSSAIN M. SHAIKH ..."
+    },
+    {
+      "case_id": "SCP_2025_042",
+      "num_sentences": 271,
+      "num_words": 6592,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (Appellate/Revisional Jurisdiction) PRESENT: MR. JUSTICE MUHAMMAD NOOR ..."
+    },
+    {
+      "case_id": "SCP_2025_043",
+      "num_sentences": 417,
+      "num_words": 9273,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (Appellate/Revisional Jurisdiction) PRESENT: MR. JUSTICE MUHAMMAD NOOR ..."
+    },
+    {
+      "case_id": "SCP_2025_044",
+      "num_sentences": 169,
+      "num_words": 3665,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/ REVISIONAL JURISDICTION) PRESENT: MR. JUSTICE KHADIM HUSSAI..."
+    },
+    {
+      "case_id": "SCP_2025_045",
+      "num_sentences": 558,
+      "num_words": 11022,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/REVISIONAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR M..."
+    },
+    {
+      "case_id": "SCP_2025_046",
+      "num_sentences": 192,
+      "num_words": 4542,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (Appellate/Revisional Jurisdiction) PRESENT: MR. JUSTICE DR. SYED MUHAM..."
+    },
+    {
+      "case_id": "SCP_2025_047",
+      "num_sentences": 221,
+      "num_words": 10058,
+      "text_preview": "2016 Gi 4/|: xd Cutlane je Cay yh 2017 Al 7/|: yucd Cutlane ye Cry 2019 GI4/| - rd utlane je Cay yh ..."
+    },
+    {
+      "case_id": "SCP_2025_048",
+      "num_sentences": 251,
+      "num_words": 5254,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE DR. SYED MUHAMMAD ANWER, ..."
+    },
+    {
+      "case_id": "SCP_2025_049",
+      "num_sentences": 42,
+      "num_words": 1056,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CH..."
+    },
+    {
+      "case_id": "SCP_2025_050",
+      "num_sentences": 229,
+      "num_words": 3604,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT { APpellate Jurisdiction ) PRESENT: MR. JUSTICE ABDUL WAHEED SIDDIQUI C..."
+    },
+    {
+      "case_id": "SCP_2025_051",
+      "num_sentences": 544,
+      "num_words": 8283,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/REVISIONAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR ..."
+    },
+    {
+      "case_id": "SCP_2025_052",
+      "num_sentences": 29,
+      "num_words": 647,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMMAD ANWER, AC..."
+    },
+    {
+      "case_id": "SCP_2025_053",
+      "num_sentences": 219,
+      "num_words": 7441,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT Appellate/Revisional Jurisdiction) PRESENT: MR. JUSTICE DR. SYED MUHAMM..."
+    },
+    {
+      "case_id": "SCP_2025_054",
+      "num_sentences": 123,
+      "num_words": 1777,
+      "text_preview": "Cr. Appeal No. 12/I of 2021 L/W Cr. Reference No. 03/I of 2021 IN THE FEDERAL SHARIAT COURT OF PAKIS..."
+    },
+    {
+      "case_id": "SCP_2025_055",
+      "num_sentences": 47,
+      "num_words": 901,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMMAD ANWER, AC..."
+    },
+    {
+      "case_id": "SCP_2025_056",
+      "num_sentences": 273,
+      "num_words": 4041,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CH..."
+    },
+    {
+      "case_id": "SCP_2025_057",
+      "num_sentences": 214,
+      "num_words": 2674,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, C..."
+    },
+    {
+      "case_id": "SCP_2025_058",
+      "num_sentences": 208,
+      "num_words": 2740,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, C..."
+    },
+    {
+      "case_id": "SCP_2025_059",
+      "num_sentences": 111,
+      "num_words": 2885,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE MUHAMMAD NOOR MESKANZAI, ..."
+    },
+    {
+      "case_id": "SCP_2025_060",
+      "num_sentences": 145,
+      "num_words": 2593,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMMAD ANWER MR..."
+    },
+    {
+      "case_id": "SCP_2025_061",
+      "num_sentences": 220,
+      "num_words": 4866,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/REVISIONAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR ..."
+    },
+    {
+      "case_id": "SCP_2025_062",
+      "num_sentences": 305,
+      "num_words": 4789,
+      "text_preview": "Jail Cr. Appeal No. 3/K of 2020 = L/W Cr. Murder Reference No. 1/K of 2020 IN THE FEDERAL SHARIAT CO..."
+    },
+    {
+      "case_id": "SCP_2025_063",
+      "num_sentences": 159,
+      "num_words": 2859,
+      "text_preview": "id IN THE FEDERAL SHARIJAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI..."
+    },
+    {
+      "case_id": "SCP_2025_064",
+      "num_sentences": 346,
+      "num_words": 8961,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAIT, C..."
+    },
+    {
+      "case_id": "SCP_2025_065",
+      "num_sentences": 217,
+      "num_words": 2671,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, C..."
+    },
+    {
+      "case_id": "SCP_2025_066",
+      "num_sentences": 178,
+      "num_words": 4596,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE DR. SYED MUHAMMAD ANWER M..."
+    },
+    {
+      "case_id": "SCP_2025_067",
+      "num_sentences": 224,
+      "num_words": 2463,
+      "text_preview": "Jail Cr. Appeal No. 4/K of 2021 A/W Jail Cr. Appeal No. 6/K of 2017 A/W Cr. Appeal No. 23/K of 2018 ..."
+    },
+    {
+      "case_id": "SCP_2025_068",
+      "num_sentences": 193,
+      "num_words": 5541,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE KHADIM HUSSAIN M. SHAIKH ..."
+    },
+    {
+      "case_id": "SCP_2025_069",
+      "num_sentences": 96,
+      "num_words": 1868,
+      "text_preview": "IN THE FEDERAL SHARTAT COURT (Appellate Jurisdiction) PRESENT MR. JUSTICE NAZIR AHMAD BHATTI, CHIEF ..."
+    },
+    {
+      "case_id": "SCP_2025_070",
+      "num_sentences": 111,
+      "num_words": 2829,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE MUHAMMAD NOOR MESKANZAI, ..."
+    },
+    {
+      "case_id": "SCP_2025_071",
+      "num_sentences": 402,
+      "num_words": 9061,
+      "text_preview": "me IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE DR. SYED MUHAMMAD ANWE..."
+    },
+    {
+      "case_id": "SCP_2025_072",
+      "num_sentences": 97,
+      "num_words": 2400,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE MUHAMMAD NOOR MESKANZAI, ..."
+    },
+    {
+      "case_id": "SCP_2025_073",
+      "num_sentences": 179,
+      "num_words": 3004,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEF J..."
+    },
+    {
+      "case_id": "SCP_2025_074",
+      "num_sentences": 95,
+      "num_words": 1922,
+      "text_preview": "J. Cr. Appeal No. 9/I of 2020 FEDERAL SHARIAT COURT OF PAKISTAN (Appellate/Revisional Jurisdiction) ..."
+    },
+    {
+      "case_id": "SCP_2025_075",
+      "num_sentences": 147,
+      "num_words": 2300,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, C..."
+    },
+    {
+      "case_id": "SCP_2025_076",
+      "num_sentences": 126,
+      "num_words": 2200,
+      "text_preview": "Cr. Revision No. 2-P of 2021 IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate/Revisional Jurisdic..."
+    },
+    {
+      "case_id": "SCP_2025_077",
+      "num_sentences": 146,
+      "num_words": 3179,
+      "text_preview": "IN HE PODER SHARIAT COURT C Appetiate eer meme PRESENT Ma. wdustica De. Pungib-ui Rahaman Vr. dastic..."
+    },
+    {
+      "case_id": "SCP_2025_078",
+      "num_sentences": 38,
+      "num_words": 866,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAT, CH..."
+    },
+    {
+      "case_id": "SCP_2025_079",
+      "num_sentences": 129,
+      "num_words": 3909,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CH..."
+    },
+    {
+      "case_id": "SCP_2025_080",
+      "num_sentences": 216,
+      "num_words": 3867,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT. ( Original ‘Jurisdiction ) PRESENT. Mr. Justice Dr. Tanzilur-Rahman CH..."
+    },
+    {
+      "case_id": "SCP_2025_081",
+      "num_sentences": 281,
+      "num_words": 4945,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT ~— (ORIGINAL JURISDICTION) PRESENT. HON: MR. JUSTICE CH. EJAZ YOUSAF, C..."
+    },
+    {
+      "case_id": "SCP_2025_082",
+      "num_sentences": 161,
+      "num_words": 2572,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate Jurisdiction) - PRESENT SYED MUHAMMAD FAROOQ SHA..."
+    },
+    {
+      "case_id": "SCP_2025_083",
+      "num_sentences": 67,
+      "num_words": 2298,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Original Jurisdiction) Present: MR. JUSTICE MUHAMMAD NOOR ..."
+    },
+    {
+      "case_id": "SCP_2025_084",
+      "num_sentences": 210,
+      "num_words": 5172,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE MUHAMMAD NOOR MESKANZAI, ..."
+    },
+    {
+      "case_id": "SCP_2025_085",
+      "num_sentences": 735,
+      "num_words": 15650,
+      "text_preview": "ot IN THE FEDERAL SHARIAT COURT (Original Jurisdiction ) PRESENT: HON. MR. JUSTICE DR. TANZIL-UR-RAH..."
+    },
+    {
+      "case_id": "SCP_2025_086",
+      "num_sentences": 104,
+      "num_words": 1982,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE / REVISIONAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHA..."
+    },
+    {
+      "case_id": "SCP_2025_087",
+      "num_sentences": 392,
+      "num_words": 9053,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE DR. SYED MUHAMMAD ANWER M..."
+    },
+    {
+      "case_id": "SCP_2025_088",
+      "num_sentences": 147,
+      "num_words": 3008,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR..."
+    },
+    {
+      "case_id": "SCP_2025_089",
+      "num_sentences": 176,
+      "num_words": 3489,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE / REVISIONAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR..."
+    },
+    {
+      "case_id": "SCP_2025_090",
+      "num_sentences": 80,
+      "num_words": 1991,
+      "text_preview": "In the Federal Shariat Court Yiginal Jurisdiction) ” Present MR. JUSTICE GUL MUHAMMAD KHAN, CHIEF JU..."
+    },
+    {
+      "case_id": "SCP_2025_091",
+      "num_sentences": 110,
+      "num_words": 2284,
+      "text_preview": "Shariat Petition No. 8/I of 2020 Shariat Petition No. 9/I of 2020 IN THE FEDERAL SHARIAT COURT OF PA..."
+    },
+    {
+      "case_id": "SCP_2025_092",
+      "num_sentences": 83,
+      "num_words": 2226,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAL CHI..."
+    },
+    {
+      "case_id": "SCP_2025_093",
+      "num_sentences": 74,
+      "num_words": 1233,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT MR. JUSTICE SYED MUHAMMAD ..."
+    },
+    {
+      "case_id": "SCP_2025_094",
+      "num_sentences": 194,
+      "num_words": 7457,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CH..."
+    },
+    {
+      "case_id": "SCP_2025_095",
+      "num_sentences": 189,
+      "num_words": 2795,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT MR. JUSTICE MUHAMMAD NOOR ..."
+    },
+    {
+      "case_id": "SCP_2025_096",
+      "num_sentences": 634,
+      "num_words": 10107,
+      "text_preview": "Jail Cr. Appeal No. 19/K of 2018 IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate/Revisional Juri..."
+    },
+    {
+      "case_id": "SCP_2025_097",
+      "num_sentences": 126,
+      "num_words": 2529,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (REVISIONAL JURISDICTION) PRESENT MR. JUSTICE MEHMOOD MAQBOOL BAJWA REV..."
+    },
+    {
+      "case_id": "SCP_2025_098",
+      "num_sentences": 88,
+      "num_words": 1552,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate/ Revisional Jurisdiction) PRESENT MR. JUSTICE SY..."
+    },
+    {
+      "case_id": "SCP_2025_099",
+      "num_sentences": 107,
+      "num_words": 2001,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate/RevisionalJurisdiction) JUSTICE SYED MUHAMMAD FA..."
+    },
+    {
+      "case_id": "SCP_2025_100",
+      "num_sentences": 544,
+      "num_words": 8283,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/REVISIONAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR ..."
+    },
+    {
+      "case_id": "SCP_2025_101",
+      "num_sentences": 113,
+      "num_words": 2410,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate/Revisional Jurisdiction) _ PRESENT | MR. JUSTICE..."
+    },
+    {
+      "case_id": "SCP_2025_102",
+      "num_sentences": 92,
+      "num_words": 1467,
+      "text_preview": "Crl. Revision Petition No. 03/I of 2018. 1 IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate Juris..."
+    },
+    {
+      "case_id": "SCP_2025_103",
+      "num_sentences": 151,
+      "num_words": 3360,
+      "text_preview": "Cr. Revision No. 3/L of 2018 1|Page IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate/Revisional J..."
+    },
+    {
+      "case_id": "SCP_2025_104",
+      "num_sentences": 225,
+      "num_words": 5379,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (Appellate Jurisdiction) PRESENT: MR. JUSTICE MEHMOOD MAQBOOL BAJWA MR...."
+    },
+    {
+      "case_id": "SCP_2025_105",
+      "num_sentences": 212,
+      "num_words": 3905,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT ( Appellate Jurisdiction ) PRESENT HON. MR. JUSTICE MUHAMMAD SIDDIQUE C..."
+    },
+    {
+      "case_id": "SCP_2025_106",
+      "num_sentences": 230,
+      "num_words": 3818,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate/ Revisional Jurisdiction) Crl. Appeal No. 05/I o..."
+    },
+    {
+      "case_id": "SCP_2025_107",
+      "num_sentences": 83,
+      "num_words": 1511,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT MR. JUSTICE SYED MUHAMMAD ..."
+    },
+    {
+      "case_id": "SCP_2025_108",
+      "num_sentences": 283,
+      "num_words": 5331,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION ) t; ~~ =: |. Present: © HON: MR. JUSTICE B. G...."
+    },
+    {
+      "case_id": "SCP_2025_109",
+      "num_sentences": 213,
+      "num_words": 3701,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT. (Appellate Jurisdiction) © PRESENT, Hon: Mr. Justice Muhammad Siddique..."
+    },
+    {
+      "case_id": "SCP_2025_110",
+      "num_sentences": 209,
+      "num_words": 2742,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, C..."
+    },
+    {
+      "case_id": "SCP_2025_111",
+      "num_sentences": 524,
+      "num_words": 11322,
+      "text_preview": "Seas - Ln ~~ IN THE FEDERAL SHARIAT COURT CORIGINAL JURISDICTION) Present: Mr. Justice Aftab Hussain..."
+    },
+    {
+      "case_id": "SCP_2025_112",
+      "num_sentences": 76,
+      "num_words": 2637,
+      "text_preview": "FRAL SHARTAT EOURT ate Jurisdiction PRESENT: Mr. Justice Aftab Hussain Chief Justice Mr. Justice Ali..."
+    },
+    {
+      "case_id": "SCP_2025_113",
+      "num_sentences": 161,
+      "num_words": 3364,
+      "text_preview": "Criminal Appeal No. 8-I of 2018 1 IN THE FEDERAL SHARIAT COURT (Appellate Jurisdiction) PRESENT: MR...."
+    },
+    {
+      "case_id": "SCP_2025_114",
+      "num_sentences": 158,
+      "num_words": 3451,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT ( ( APPELLATE JURISDICTION PRESENT Mr. Justice Mr. Justice Mr. Justice ..."
+    },
+    {
+      "case_id": "SCP_2025_115",
+      "num_sentences": 233,
+      "num_words": 6229,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT (Appellate Jurisdiction) PRESENT: MR. JUSTICE DR. FIDA MUHAMMAD KHAN MR..."
+    },
+    {
+      "case_id": "SCP_2025_116",
+      "num_sentences": 137,
+      "num_words": 2361,
+      "text_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate Jurisdiction) JUSTICE SYED MUHAMMAD FAROOQ SHAH ..."
+    },
+    {
+      "case_id": "SCP_2025_117",
+      "num_sentences": 113,
+      "num_words": 2412,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE ATHAR MINALLAH MR. JU..."
+    },
+    {
+      "case_id": "SCP_2025_118",
+      "num_sentences": 112,
+      "num_words": 2071,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN PRESENT: (APPELLATE JURISDICTION) MR. JUSTICE ATHAR MINALLAH MR. JU..."
+    },
+    {
+      "case_id": "SCP_2025_119",
+      "num_sentences": 65,
+      "num_words": 1193,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT Justice Amin-ud-Din Khan Justice S..."
+    },
+    {
+      "case_id": "SCP_2025_120",
+      "num_sentences": 23,
+      "num_words": 409,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Justice Syed Hasan Azhar Rizvi Ju..."
+    },
+    {
+      "case_id": "SCP_2025_121",
+      "num_sentences": 126,
+      "num_words": 2413,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: JUSTICE JAMAL KHAN MANDOKHAIL JUS..."
+    },
+    {
+      "case_id": "SCP_2025_122",
+      "num_sentences": 39,
+      "num_words": 756,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Mr. Justice Syed Hasan Azhar Rizv..."
+    },
+    {
+      "case_id": "SCP_2025_123",
+      "num_sentences": 38,
+      "num_words": 914,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Mr. Justice Yahya Afridi, CJ Mr. ..."
+    },
+    {
+      "case_id": "SCP_2025_124",
+      "num_sentences": 29,
+      "num_words": 488,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE SYED HASAN AZHAR RIZV..."
+    },
+    {
+      "case_id": "SCP_2025_125",
+      "num_sentences": 137,
+      "num_words": 3823,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Mr. Justice Irfan Saadat Khan Mr...."
+    },
+    {
+      "case_id": "SCP_2025_126",
+      "num_sentences": 97,
+      "num_words": 1691,
+      "text_preview": "SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Justice Jamal Khan Mandokhail Justice Mu..."
+    },
+    {
+      "case_id": "SCP_2025_127",
+      "num_sentences": 71,
+      "num_words": 1513,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN iN ide SUlness (Appellate Jurisdiction) PRESENT: Justice Muhammad H..."
+    },
+    {
+      "case_id": "SCP_2025_128",
+      "num_sentences": 87,
+      "num_words": 1806,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Justice Muhammad Hashim Khan Kaka..."
+    },
+    {
+      "case_id": "SCP_2025_129",
+      "num_sentences": 41,
+      "num_words": 718,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE SYED HASAN AZHAR RIZV..."
+    },
+    {
+      "case_id": "SCP_2025_130",
+      "num_sentences": 51,
+      "num_words": 957,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Justice Muhammad Ali Mazhar Justic..."
+    },
+    {
+      "case_id": "SCP_2025_131",
+      "num_sentences": 43,
+      "num_words": 919,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE SYED HASAN AZHAR RIZV..."
+    },
+    {
+      "case_id": "SCP_2025_132",
+      "num_sentences": 33,
+      "num_words": 627,
+      "text_preview": "THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Bench: Mr. Justice Athar Minallah Mr. Justice..."
+    },
+    {
+      "case_id": "SCP_2025_133",
+      "num_sentences": 175,
+      "num_words": 4902,
+      "text_preview": "THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Bench: Mr. Justice Athar Minallah Mr. Justice..."
+    },
+    {
+      "case_id": "SCP_2025_134",
+      "num_sentences": 45,
+      "num_words": 1218,
+      "text_preview": "SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Mr. Justice Muhammad Ali Mazhar Mr. Just..."
+    },
+    {
+      "case_id": "SCP_2025_135",
+      "num_sentences": 75,
+      "num_words": 1643,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Mr. Justice Yahya Afridi, CJ Mr. ..."
+    },
+    {
+      "case_id": "SCP_2025_136",
+      "num_sentences": 103,
+      "num_words": 1633,
+      "text_preview": "SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) cy v PRESENT: Justice Shahid Waheed Justice Musar..."
+    },
+    {
+      "case_id": "SCP_2025_137",
+      "num_sentences": 218,
+      "num_words": 4118,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Justice Musarrat Hilali Justice A..."
+    },
+    {
+      "case_id": "SCP_2025_138",
+      "num_sentences": 188,
+      "num_words": 5135,
+      "text_preview": "(Appellate Jurisdiction) Present: Mr. Justice Irfan Saadat Khan Mr. Justice Aqeel Ahmed Abbasi Civil..."
+    },
+    {
+      "case_id": "SCP_2025_139",
+      "num_sentences": 277,
+      "num_words": 5969,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Bench-II: Mr. Justice Syed Mansoor Ali Sha..."
+    },
+    {
+      "case_id": "SCP_2025_140",
+      "num_sentences": 48,
+      "num_words": 950,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Mr. Justice Yahya Afridi, CJ Mr. ..."
+    },
+    {
+      "case_id": "SCP_2025_141",
+      "num_sentences": 73,
+      "num_words": 2042,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Justice Muhammad Ali Mazhar Justic..."
+    },
+    {
+      "case_id": "SCP_2025_142",
+      "num_sentences": 157,
+      "num_words": 2426,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT Justice Syed Hasan Azhar Rizvi Jus..."
+    },
+    {
+      "case_id": "SCP_2025_143",
+      "num_sentences": 147,
+      "num_words": 2150,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: JUSTICE YAHYA AFRIDI, CJ JUSTICE ..."
+    },
+    {
+      "case_id": "SCP_2025_144",
+      "num_sentences": 61,
+      "num_words": 1068,
+      "text_preview": "No i Ay IN THE SUPREME COURT OF PAKISTAN S a z (APPELLATE JURISDICTION) PRESENT: JUSTICE YAHYA AFRID..."
+    },
+    {
+      "case_id": "SCP_2025_145",
+      "num_sentences": 144,
+      "num_words": 3925,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Justice Muhammad Ali Mazhar Justic..."
+    },
+    {
+      "case_id": "SCP_2025_146",
+      "num_sentences": 66,
+      "num_words": 1437,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Mr. Justice Yahya Afridi, CJ Mr. ..."
+    },
+    {
+      "case_id": "SCP_2025_147",
+      "num_sentences": 166,
+      "num_words": 4865,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Justice Amin-Ud-Din Khan Justice ..."
+    },
+    {
+      "case_id": "SCP_2025_148",
+      "num_sentences": 122,
+      "num_words": 2709,
+      "text_preview": "SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Justice Shahid Waheed Justice Shahid Bil..."
+    },
+    {
+      "case_id": "SCP_2025_149",
+      "num_sentences": 213,
+      "num_words": 3856,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Mr. Justice Muhammad Ali Mazhar Mr..."
+    },
+    {
+      "case_id": "SCP_2025_150",
+      "num_sentences": 112,
+      "num_words": 2615,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Justice Muhammad Ali Mazhar Justic..."
+    },
+    {
+      "case_id": "SCP_2025_151",
+      "num_sentences": 230,
+      "num_words": 3015,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN | (APPELLATE JURISDICTION) PRESENT: JUSTICE YAHYA AFRIDI, CJ JUSTIC..."
+    },
+    {
+      "case_id": "SCP_2025_152",
+      "num_sentences": 48,
+      "num_words": 846,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Mr. Justice Yahya Afridi, CJ Mr. ..."
+    },
+    {
+      "case_id": "SCP_2025_153",
+      "num_sentences": 70,
+      "num_words": 1775,
+      "text_preview": "SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Justice Muhammad Ali Mazhar Justice Musa..."
+    },
+    {
+      "case_id": "SCP_2025_154",
+      "num_sentences": 94,
+      "num_words": 1557,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT Justice Amin-ud-Din Khan Justice S..."
+    },
+    {
+      "case_id": "SCP_2025_155",
+      "num_sentences": 451,
+      "num_words": 9022,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Mr. Justice Yahya Afridi, CJ Mr. ..."
+    },
+    {
+      "case_id": "SCP_2025_156",
+      "num_sentences": 55,
+      "num_words": 978,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Mr. Justice Syed Mansoor Ali Shah..."
+    },
+    {
+      "case_id": "SCP_2025_157",
+      "num_sentences": 53,
+      "num_words": 1481,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Mr. Justice Muhammad Ali Mazhar Mr..."
+    },
+    {
+      "case_id": "SCP_2025_158",
+      "num_sentences": 165,
+      "num_words": 2544,
+      "text_preview": "SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) cL 4. > PRESENT: Justice Muhammad Hashim Khan Kak..."
+    },
+    {
+      "case_id": "SCP_2025_159",
+      "num_sentences": 86,
+      "num_words": 1941,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE SYED HASAN AZHAR RIZV..."
+    },
+    {
+      "case_id": "SCP_2025_160",
+      "num_sentences": 81,
+      "num_words": 1516,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE SYED HASAN AZHAR RIZV..."
+    },
+    {
+      "case_id": "SCP_2025_161",
+      "num_sentences": 84,
+      "num_words": 1570,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) BENCH -VII PRESENT: JUSTICE MUHAMMAD HASHI..."
+    },
+    {
+      "case_id": "SCP_2025_162",
+      "num_sentences": 67,
+      "num_words": 1215,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE MALIK SHAHZAD AHMAD K..."
+    },
+    {
+      "case_id": "SCP_2025_163",
+      "num_sentences": 128,
+      "num_words": 2481,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: JUSTICE MUHAMMAD HASHIM KHAN KAKA..."
+    },
+    {
+      "case_id": "SCP_2025_164",
+      "num_sentences": 92,
+      "num_words": 1470,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE ATHAR MINALLAH MR. JU..."
+    },
+    {
+      "case_id": "SCP_2025_165",
+      "num_sentences": 126,
+      "num_words": 2506,
+      "text_preview": "t ‘ IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: JUSTICE MUHAMMAD HASHIM KHAN ..."
+    },
+    {
+      "case_id": "SCP_2025_166",
+      "num_sentences": 85,
+      "num_words": 2143,
+      "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE MALIK SHAHZAD AHMAD K..."
+    }
+  ]
+}

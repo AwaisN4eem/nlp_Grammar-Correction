@@ -1,0 +1,391 @@
+{
+  "metadata": {
+    "timestamp": "2025-11-09 01:06:21",
+    "num_queries": 10,
+    "top_k": 5,
+    "total_documents": 165,
+    "embedding_dim": 50
+  },
+  "results": [
+    {
+      "query_case_id": "SCP_2025_058",
+      "query_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CHIEF JUSTICE MR. JUSTICE DR. SYED MUHAMMAD ANWER MR. JUSTICE KHADIM HUSSAIN M. SHAIKH CRIMINAL AP...",
+      "avg_similarity": 0.9533323114889921,
+      "similarity_explanation": "The query case shows very high similarity to the retrieved cases (avg=0.953, range=[0.929, 1.000]). These cases likely share similar legal issues, arguments, or subject matter. The similarity is based on semantic embeddings derived from the document content, which capture legal terminology, concepts, and context.",
+      "similar_cases": [
+        {
+          "case_id": "SCP_2025_110",
+          "similarity_score": 0.9999760491362583,
+          "rank": 1,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CHIEF JUSTICE MR. JUSTICE DR. SYED MUHAMMAD ANWER MR. JUSTICE KHADIM HUSSAIN M. SHAIKH CRIMINAL AP..."
+        },
+        {
+          "case_id": "SCP_2025_015",
+          "similarity_score": 0.9501217577322872,
+          "rank": 2,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (Appellate/Revisional Jurisdiction) PRESENT: MR. JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEF JUSTICE MR. JUSTICE KHADIM HUSSAIN M. SHAIKH MR. JUSTICE DR. SYED MUHAMMAD ANWER C..."
+        },
+        {
+          "case_id": "SCP_2025_057",
+          "similarity_score": 0.9442638846387297,
+          "rank": 3,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CHIEF JUSTICE MR. JUSTICE DR. SYED MUHAMMAD ANWER MR. JUSTICE KHADIM HUSSAIN M. SHAIKH JAIL CRIMIN..."
+        },
+        {
+          "case_id": "SCP_2025_065",
+          "similarity_score": 0.9435286427495443,
+          "rank": 4,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CHIEF JUSTICE MR. JUSTICE DR. SYED MUHAMMAD ANWER MR. JUSTICE KHADIM HUSSAIN M. SHAIKH JAIL CRIMIN..."
+        },
+        {
+          "case_id": "SCP_2025_068",
+          "similarity_score": 0.9287712231881406,
+          "rank": 5,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE KHADIM HUSSAIN M. SHAIKH JAIL CRIMINAL APPEAL NO. 05-K OF 2021 L/W any ALI KHAN SON OF ARBAB ALI MAHAR. 2. MOUR SON OF MIA..."
+        }
+      ]
+    },
+    {
+      "query_case_id": "SCP_2025_055",
+      "query_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMMAD ANWER, ACTING CHIEF JUSTICE MR. JUSTICE KHADIM HUSSAIN M. SHAIKH SHARIAT PETITION NO. 13/1 OF 2022 Te WN P...",
+      "avg_similarity": 0.9401324486178799,
+      "similarity_explanation": "The query case shows very high similarity to the retrieved cases (avg=0.940, range=[0.938, 0.942]). These cases likely share similar legal issues, arguments, or subject matter. The similarity is based on semantic embeddings derived from the document content, which capture legal terminology, concepts, and context.",
+      "similar_cases": [
+        {
+          "case_id": "SCP_2025_142",
+          "similarity_score": 0.942184929009987,
+          "rank": 1,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT Justice Syed Hasan Azhar Rizvi Justice Malik Shahzad Ahmad Khan Civil Petition for Leave to Appeal No. 2313 of 2024 (Against the Ju..."
+        },
+        {
+          "case_id": "SCP_2025_063",
+          "similarity_score": 0.9414119513299555,
+          "rank": 2,
+          "text_preview": "id IN THE FEDERAL SHARIJAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CHIEF JUSTICE MR. JUSTICE DR. SYED MUHAMMAD ANWER MR. JUSTICE KHADIM HUSSAIN M. SHAIKH SHARIAT ..."
+        },
+        {
+          "case_id": "SCP_2025_144",
+          "similarity_score": 0.9403353731951786,
+          "rank": 3,
+          "text_preview": "No i Ay IN THE SUPREME COURT OF PAKISTAN S a z (APPELLATE JURISDICTION) PRESENT: JUSTICE YAHYA AFRIDI, CJ JUSTICE MIANGUL HASSAN AURANGZEB CPLA NO. 2788 OF 2022 (Against the judgment dated 16. 06. ..."
+        },
+        {
+          "case_id": "SCP_2025_141",
+          "similarity_score": 0.9385700959697614,
+          "rank": 4,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Justice Muhammad Ali Mazhar Justice Syed Hasan Azhar Rizvi Justice Aqeel Ahmed Abbasi CPLA. No. 147-K/2023 (On appeal against the O..."
+        },
+        {
+          "case_id": "SCP_2025_137",
+          "similarity_score": 0.9381598935845172,
+          "rank": 5,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Justice Musarrat Hilali Justice Aqeel Ahmed Abbasi Justice Miangul Hassan Aurangzeb Civil Petition No. 1002 of 2025 (Against the o..."
+        }
+      ]
+    },
+    {
+      "query_case_id": "SCP_2025_082",
+      "query_preview": "IN THE FEDERAL SHARIAT COURT OF PAKISTAN (Appellate Jurisdiction) - PRESENT SYED MUHAMMAD FAROOQ SHAH, JUDGE CRIMINAL APPEAL NO. 23-I OF 2019 ALI GHULAM SON OF UMED ALI, MUSLIM, ADULT, BY CASTE KAP...",
+      "avg_similarity": 0.9700473508755252,
+      "similarity_explanation": "The query case shows very high similarity to the retrieved cases (avg=0.970, range=[0.962, 0.976]). These cases likely share similar legal issues, arguments, or subject matter. The similarity is based on semantic embeddings derived from the document content, which capture legal terminology, concepts, and context.",
+      "similar_cases": [
+        {
+          "case_id": "SCP_2025_003",
+          "similarity_score": 0.9763173874905122,
+          "rank": 1,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/REVISIONAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEF JUSTICE MR. JUSTICE AMEER MUHAMMAD KHAN CRIMINAL APPEAL NO. 01-K OF 2024 Talib S/o ..."
+        },
+        {
+          "case_id": "SCP_2025_051",
+          "similarity_score": 0.9735537356602528,
+          "rank": 2,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/REVISIONAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEF JUSTICE MR. JUSTICE KHADIM HUSSAIN M. SHAIKH MR. JUSTICE AMEER MUHAMMAD KHAN l. 2. ..."
+        },
+        {
+          "case_id": "SCP_2025_100",
+          "similarity_score": 0.9735537356602528,
+          "rank": 3,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/REVISIONAL JURISDICTION) PRESENT MR. JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEF JUSTICE MR. JUSTICE KHADIM HUSSAIN M. SHAIKH MR. JUSTICE AMEER MUHAMMAD KHAN l. 2. ..."
+        },
+        {
+          "case_id": "SCP_2025_045",
+          "similarity_score": 0.9652079333402843,
+          "rank": 4,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/REVISIONAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CHIEF JUSTICE MR. JUSTICE DR. SYED MUHAMMAD ANWER MR. JUSTICE KHADIM HUSSAIN M. SHAIKH ..."
+        },
+        {
+          "case_id": "SCP_2025_073",
+          "similarity_score": 0.9616039622263238,
+          "rank": 5,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT JUSTICE IQBAL HAMEEDUR RAHMAN, CHIEF JUSTICE CRIMINAL APPEAL NO. 04-K OF 2024 1. Lal Bux son of Muhammad Amin Jatoi 2. Ramzan son of Mu..."
+        }
+      ]
+    },
+    {
+      "query_case_id": "SCP_2025_065",
+      "query_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CHIEF JUSTICE MR. JUSTICE DR. SYED MUHAMMAD ANWER MR. JUSTICE KHADIM HUSSAIN M. SHAIKH JAIL CRIMIN...",
+      "avg_similarity": 0.9618986514715322,
+      "similarity_explanation": "The query case shows very high similarity to the retrieved cases (avg=0.962, range=[0.945, 1.000]). These cases likely share similar legal issues, arguments, or subject matter. The similarity is based on semantic embeddings derived from the document content, which capture legal terminology, concepts, and context.",
+      "similar_cases": [
+        {
+          "case_id": "SCP_2025_057",
+          "similarity_score": 0.9999272005342106,
+          "rank": 1,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CHIEF JUSTICE MR. JUSTICE DR. SYED MUHAMMAD ANWER MR. JUSTICE KHADIM HUSSAIN M. SHAIKH JAIL CRIMIN..."
+        },
+        {
+          "case_id": "SCP_2025_104",
+          "similarity_score": 0.9600434907727508,
+          "rank": 2,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (Appellate Jurisdiction) PRESENT: MR. JUSTICE MEHMOOD MAQBOOL BAJWA MR. JUSTICE SYED MUHAMMAD FAROOQ SHAH MR. JUSTICE SHAUKAT ALI RAKHSHANI JAIL CRIMINAL APPEAL NO. 03/..."
+        },
+        {
+          "case_id": "SCP_2025_042",
+          "similarity_score": 0.956289208832915,
+          "rank": 3,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (Appellate/Revisional Jurisdiction) PRESENT: MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CHIEF JUSTICE MR. JUSTICE DR. SYED MUHAMMAD ANWER MR. JUSTICE KHADIM HUSSAIN M. SHAIKH..."
+        },
+        {
+          "case_id": "SCP_2025_053",
+          "similarity_score": 0.948677850088096,
+          "rank": 4,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT Appellate/Revisional Jurisdiction) PRESENT: MR. JUSTICE DR. SYED MUHAMMAD ANWER, ACTING CHIEF JUSTICE MR. JUSTICE KHADIM HUSSAIN M. SHAIKH JAIL CRIMINAL APPEAL NO. 01-K..."
+        },
+        {
+          "case_id": "SCP_2025_110",
+          "similarity_score": 0.9445555071296894,
+          "rank": 5,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAI, CHIEF JUSTICE MR. JUSTICE DR. SYED MUHAMMAD ANWER MR. JUSTICE KHADIM HUSSAIN M. SHAIKH CRIMINAL AP..."
+        }
+      ]
+    },
+    {
+      "query_case_id": "SCP_2025_085",
+      "query_preview": "ot IN THE FEDERAL SHARIAT COURT (Original Jurisdiction ) PRESENT: HON. MR. JUSTICE DR. TANZIL-UR-RAHMAN - CHIEF JUSTICE HON. MR. JUSTICE IBADAT YAR KHAN — os HON. MR. JUSTICE DR. FIDA MUHAMMAD KHAN...",
+      "avg_similarity": 0.9552814262128585,
+      "similarity_explanation": "The query case shows very high similarity to the retrieved cases (avg=0.955, range=[0.944, 0.967]). These cases likely share similar legal issues, arguments, or subject matter. The similarity is based on semantic embeddings derived from the document content, which capture legal terminology, concepts, and context.",
+      "similar_cases": [
+        {
+          "case_id": "SCP_2025_090",
+          "similarity_score": 0.9669211580896366,
+          "rank": 1,
+          "text_preview": "In the Federal Shariat Court Yiginal Jurisdiction) ” Present MR. JUSTICE GUL MUHAMMAD KHAN, CHIEF JUSTICE MR. JUSTICE MUFTI SYED SHUJAAT ALI QADRI MR.. JUSTICE MUFTAKHIRUDDIN: MR. JUSTICE KAMAL MUS..."
+        },
+        {
+          "case_id": "SCP_2025_064",
+          "similarity_score": 0.9600015096797426,
+          "rank": 2,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE MUHAMMAD NOOR MESKANZAIT, CHIEF JUSTICE MR. JUSTICE SHAUKAT ALI RAKHSHANI MR. JUSTICE DR. SYED MUHAMMAD ANWER SHARIAT PETITI..."
+        },
+        {
+          "case_id": "SCP_2025_139",
+          "similarity_score": 0.9573494129606078,
+          "rank": 3,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Bench-II: Mr. Justice Syed Mansoor Ali Shah Mr. Justice Aqeel Ahmed Abbasi Civil Petition No. 1107-L of 2015 and Civil Appeal No. 247-L of ..."
+        },
+        {
+          "case_id": "SCP_2025_080",
+          "similarity_score": 0.9483978574577618,
+          "rank": 4,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT. ( Original ‘Jurisdiction ) PRESENT. Mr. Justice Dr. Tanzilur-Rahman CHIEF JUSTICE Mr. Justice Dr. Fida Muhammad Khan Mr. Justice’ Abaid Ullah Khan SHARIAT PETITION no...."
+        },
+        {
+          "case_id": "SCP_2025_034",
+          "similarity_score": 0.9437371928765432,
+          "rank": 5,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMMAD ANWER, ACTING CHIEF JUSTICE MR. JUSTICE KHADIM HUSSAIN M. SHAIKH SHARIAT PETITION NO. 03/1 OF 2016 1. Prof..."
+        }
+      ]
+    },
+    {
+      "query_case_id": "SCP_2025_123",
+      "query_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Mr. Justice Yahya Afridi, CJ Mr. Justice Syed Hasan Azhar Rizvi Mr. Justice Muhammad Shafi Siddiqui Criminal Petitions No. 1184 to...",
+      "avg_similarity": 0.9319242123866107,
+      "similarity_explanation": "The query case shows very high similarity to the retrieved cases (avg=0.932, range=[0.923, 0.949]). These cases likely share similar legal issues, arguments, or subject matter. The similarity is based on semantic embeddings derived from the document content, which capture legal terminology, concepts, and context.",
+      "similar_cases": [
+        {
+          "case_id": "SCP_2025_137",
+          "similarity_score": 0.9489945755735375,
+          "rank": 1,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Justice Musarrat Hilali Justice Aqeel Ahmed Abbasi Justice Miangul Hassan Aurangzeb Civil Petition No. 1002 of 2025 (Against the o..."
+        },
+        {
+          "case_id": "SCP_2025_146",
+          "similarity_score": 0.9328603309499904,
+          "rank": 2,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Mr. Justice Yahya Afridi, CJ Mr. Justice Muhammad Shafi Siddiqui Mr. Justice Miangul Hassan Aurangzeb Civil Petition No. 339-L of ..."
+        },
+        {
+          "case_id": "SCP_2025_144",
+          "similarity_score": 0.9283863897043141,
+          "rank": 3,
+          "text_preview": "No i Ay IN THE SUPREME COURT OF PAKISTAN S a z (APPELLATE JURISDICTION) PRESENT: JUSTICE YAHYA AFRIDI, CJ JUSTICE MIANGUL HASSAN AURANGZEB CPLA NO. 2788 OF 2022 (Against the judgment dated 16. 06. ..."
+        },
+        {
+          "case_id": "SCP_2025_150",
+          "similarity_score": 0.9263610513518172,
+          "rank": 4,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Justice Muhammad Ali Mazhar Justice Syed Hasan Azhar Rizvi Justice Aqeel Ahmed Abbasi CPLA. Nos. 407-K & 499-K/2021 On appeal again..."
+        },
+        {
+          "case_id": "SCP_2025_154",
+          "similarity_score": 0.9230187143533946,
+          "rank": 5,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT Justice Amin-ud-Din Khan Justice Syed Hasan Azhar Rizvi Civil Petition No. 74 of 2025 (Against the Order dated 20. 11. 2024 passed ..."
+        }
+      ]
+    },
+    {
+      "query_case_id": "SCP_2025_153",
+      "query_preview": "SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Justice Muhammad Ali Mazhar Justice Musarrat Hilali CPLA No. 706/2021 [Against the judgment/order dated 09. 12. 2020 passed by the Khyber...",
+      "avg_similarity": 0.9684501113817479,
+      "similarity_explanation": "The query case shows very high similarity to the retrieved cases (avg=0.968, range=[0.962, 0.979]). These cases likely share similar legal issues, arguments, or subject matter. The similarity is based on semantic embeddings derived from the document content, which capture legal terminology, concepts, and context.",
+      "similar_cases": [
+        {
+          "case_id": "SCP_2025_145",
+          "similarity_score": 0.9794049834630543,
+          "rank": 1,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Justice Muhammad Ali Mazhar Justice Syed Hasan Azhar Rizvi Justice Aqeel Ahmed Abbasi CPLA. No. 03-K of 2023 On appeal against the ..."
+        },
+        {
+          "case_id": "SCP_2025_138",
+          "similarity_score": 0.9731317746554861,
+          "rank": 2,
+          "text_preview": "(Appellate Jurisdiction) Present: Mr. Justice Irfan Saadat Khan Mr. Justice Aqeel Ahmed Abbasi Civil Petition No. 1032-K of 2025 Against the judgment dated 28. 07. 2025 of the High Court of Sindh a..."
+        },
+        {
+          "case_id": "SCP_2025_151",
+          "similarity_score": 0.9638381961200798,
+          "rank": 3,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN | (APPELLATE JURISDICTION) PRESENT: JUSTICE YAHYA AFRIDI, CJ JUSTICE MUHAMMAD SHAFI SIDDIQUI JUSTICE MIANGUL HASSAN AURANGZEB CPLA NO. 5516 OF 2024 (Against the ord..."
+        },
+        {
+          "case_id": "SCP_2025_128",
+          "similarity_score": 0.9635782735848157,
+          "rank": 4,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Justice Muhammad Hashim Khan Kakar os / Justice Ishtiag Ibrahim S ‘2D / 4 Justice Ali Baqar Najafi Criminal Petition No. 433/2025 ..."
+        },
+        {
+          "case_id": "SCP_2025_150",
+          "similarity_score": 0.962297329085304,
+          "rank": 5,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Justice Muhammad Ali Mazhar Justice Syed Hasan Azhar Rizvi Justice Aqeel Ahmed Abbasi CPLA. Nos. 407-K & 499-K/2021 On appeal again..."
+        }
+      ]
+    },
+    {
+      "query_case_id": "SCP_2025_130",
+      "query_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Justice Muhammad Ali Mazhar Justice Irfan Saadat Khan Justice Malik Shahzad Ahmad Khan CRL. P. L. A. No. 745 OF 2025 On appeal agai...",
+      "avg_similarity": 0.9552350757518229,
+      "similarity_explanation": "The query case shows very high similarity to the retrieved cases (avg=0.955, range=[0.942, 0.974]). These cases likely share similar legal issues, arguments, or subject matter. The similarity is based on semantic embeddings derived from the document content, which capture legal terminology, concepts, and context.",
+      "similar_cases": [
+        {
+          "case_id": "SCP_2025_132",
+          "similarity_score": 0.9743116990402334,
+          "rank": 1,
+          "text_preview": "THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Bench: Mr. Justice Athar Minallah Mr. Justice Ali Baqar Najafi Criminal Petition No. 960 of 2025 (Against order dated 09. 05. 2025 of the Isla..."
+        },
+        {
+          "case_id": "SCP_2025_119",
+          "similarity_score": 0.9671084431255846,
+          "rank": 2,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT Justice Amin-ud-Din Khan Justice Syed Hasan Azhar Rizvi Criminal Petition No. 1033 of 2025 (Against the Order dated 20. 06. 2025 pa..."
+        },
+        {
+          "case_id": "SCP_2025_144",
+          "similarity_score": 0.9493447921869517,
+          "rank": 3,
+          "text_preview": "No i Ay IN THE SUPREME COURT OF PAKISTAN S a z (APPELLATE JURISDICTION) PRESENT: JUSTICE YAHYA AFRIDI, CJ JUSTICE MIANGUL HASSAN AURANGZEB CPLA NO. 2788 OF 2022 (Against the judgment dated 16. 06. ..."
+        },
+        {
+          "case_id": "SCP_2025_040",
+          "similarity_score": 0.943165641141354,
+          "rank": 4,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (APPELLATE/ REVISIONAL JURISDICTION) PRESENT: MR. JUSTICE KHADIM HUSSAIN M. SHAIKH CRIMINAL REVISION NO. 01-K OF 2023 MST. SASSI HIZBULLAH, DAUGHTER OF HIZBULLAH CHHAJR..."
+        },
+        {
+          "case_id": "SCP_2025_121",
+          "similarity_score": 0.9422448032649903,
+          "rank": 5,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: JUSTICE JAMAL KHAN MANDOKHAIL JUSTICE MIANGUL HASSAN AURANGZEB Crl. P. L. A. No. 1121 of 2021 (Against judgment dated 23. 08. 2021..."
+        }
+      ]
+    },
+    {
+      "query_case_id": "SCP_2025_124",
+      "query_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE SYED HASAN AZHAR RIZVI MR. JUSTICE MALIK SHAHZAD AHMAD KHAN CRIMINAL PETITION NO. 1408 OF 2025 (On appeal against the ...",
+      "avg_similarity": 0.9192295169217154,
+      "similarity_explanation": "The query case shows very high similarity to the retrieved cases (avg=0.919, range=[0.907, 0.931]). These cases likely share similar legal issues, arguments, or subject matter. The similarity is based on semantic embeddings derived from the document content, which capture legal terminology, concepts, and context.",
+      "similar_cases": [
+        {
+          "case_id": "SCP_2025_131",
+          "similarity_score": 0.9305169039682806,
+          "rank": 1,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE SYED HASAN AZHAR RIZVI MR. JUSTICE MALIK SHAHZAD AHMAD KHAN CRIMINAL PETITION NO. 868 OF 2025 (On appeal against the o..."
+        },
+        {
+          "case_id": "SCP_2025_129",
+          "similarity_score": 0.9301273394737332,
+          "rank": 2,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (APPELLATE JURISDICTION) PRESENT: MR. JUSTICE SYED HASAN AZHAR RIZVI MR. JUSTICE MALIK SHAHZAD AHMAD KHAN Criminal Petition No. 585 of 2025 (On appeal against the O..."
+        },
+        {
+          "case_id": "SCP_2025_137",
+          "similarity_score": 0.9160957606474565,
+          "rank": 3,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT: Justice Musarrat Hilali Justice Aqeel Ahmed Abbasi Justice Miangul Hassan Aurangzeb Civil Petition No. 1002 of 2025 (Against the o..."
+        },
+        {
+          "case_id": "SCP_2025_055",
+          "similarity_score": 0.9119498523630158,
+          "rank": 4,
+          "text_preview": "IN THE FEDERAL SHARIAT COURT (ORIGINAL JURISDICTION) PRESENT MR. JUSTICE DR. SYED MUHAMMAD ANWER, ACTING CHIEF JUSTICE MR. JUSTICE KHADIM HUSSAIN M. SHAIKH SHARIAT PETITION NO. 13/1 OF 2022 Te WN P..."
+        },
+        {
+          "case_id": "SCP_2025_140",
+          "similarity_score": 0.9074577281560907,
+          "rank": 5,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present: Mr. Justice Yahya Afridi, CJ Mr. Justice Muhammad Shafi Siddiqui Mr. Justice Miangul Hassan Aurangzeb Civil Petition No. 110 of 20..."
+        }
+      ]
+    },
+    {
+      "query_case_id": "SCP_2025_142",
+      "query_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT Justice Syed Hasan Azhar Rizvi Justice Malik Shahzad Ahmad Khan Civil Petition for Leave to Appeal No. 2313 of 2024 (Against the Ju...",
+      "avg_similarity": 0.9680208653111866,
+      "similarity_explanation": "The query case shows very high similarity to the retrieved cases (avg=0.968, range=[0.963, 0.972]). These cases likely share similar legal issues, arguments, or subject matter. The similarity is based on semantic embeddings derived from the document content, which capture legal terminology, concepts, and context.",
+      "similar_cases": [
+        {
+          "case_id": "SCP_2025_154",
+          "similarity_score": 0.972319604300937,
+          "rank": 1,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) PRESENT Justice Amin-ud-Din Khan Justice Syed Hasan Azhar Rizvi Civil Petition No. 74 of 2025 (Against the Order dated 20. 11. 2024 passed ..."
+        },
+        {
+          "case_id": "SCP_2025_150",
+          "similarity_score": 0.9690309205657279,
+          "rank": 2,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Justice Muhammad Ali Mazhar Justice Syed Hasan Azhar Rizvi Justice Aqeel Ahmed Abbasi CPLA. Nos. 407-K & 499-K/2021 On appeal again..."
+        },
+        {
+          "case_id": "SCP_2025_144",
+          "similarity_score": 0.9677136996665336,
+          "rank": 3,
+          "text_preview": "No i Ay IN THE SUPREME COURT OF PAKISTAN S a z (APPELLATE JURISDICTION) PRESENT: JUSTICE YAHYA AFRIDI, CJ JUSTICE MIANGUL HASSAN AURANGZEB CPLA NO. 2788 OF 2022 (Against the judgment dated 16. 06. ..."
+        },
+        {
+          "case_id": "SCP_2025_138",
+          "similarity_score": 0.9676925500827073,
+          "rank": 4,
+          "text_preview": "(Appellate Jurisdiction) Present: Mr. Justice Irfan Saadat Khan Mr. Justice Aqeel Ahmed Abbasi Civil Petition No. 1032-K of 2025 Against the judgment dated 28. 07. 2025 of the High Court of Sindh a..."
+        },
+        {
+          "case_id": "SCP_2025_157",
+          "similarity_score": 0.9633475519400271,
+          "rank": 5,
+          "text_preview": "IN THE SUPREME COURT OF PAKISTAN (Appellate Jurisdiction) Present Mr. Justice Muhammad Ali Mazhar Mr. Justice Syed Hasan Azhar Rizvi Mr. Justice Aqeel Ahmed Abbasi Civil Petitions No. 933-K to 935-..."
+        }
+      ]
+    }
+  ]
+}
